@@ -1,5 +1,19 @@
 [
  {
+  "id": "parfium:MORE",
+  "shop": "parfium",
+  "code": "MORE",
+  "discount": "-20%",
+  "minOrder": null,
+  "validUntil": null,
+  "app": false,
+  "text": "Козметика Грим Зареждане... Подари си повече коледна магия с -20% на всеки втори продукт с код MORE 100% автентични продукти Доставка 1–3 работни дни Собствен showroom в София 4.6 в Google",
+  "source": "https://parfium.bg/",
+  "firstSeen": "2026-12-01T08:54:40.566Z",
+  "lastSeen": "2026-12-01T08:54:40.566Z",
+  "active": true
+ },
+ {
   "id": "parfium:BF26",
   "shop": "parfium",
   "code": "BF26",
