@@ -1,5 +1,344 @@
 [
  {
+  "id": "parfimo:870859",
+  "shop": "parfimo",
+  "brand": "Fragrance World",
+  "name": "Barakkat Rouge 540 Парфюмен екстракт 100 ml",
+  "url": "https://parfimo.bg/fragrance-world-barakkat-rouge-540-parfumen-ekstrakt-100-ml_z870859/",
+  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
+  "price": 21.5,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Extrait de Parfum унисекс",
+  "labels": [
+   "Нов продукт",
+   "Арабски аромати"
+  ],
+  "shopRating": null,
+  "gender": "unisex",
+  "concentration": "Extrait",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Fragrance%20World%20Barakkat%20Rouge%20540",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1275481",
+  "shop": "parfimo",
+  "brand": "Laura Biagiotti",
+  "name": "Roma Uomo Eau de Toilette за мъже 75 ml",
+  "url": "https://parfimo.bg/laura-biagiotti-roma-uomo-eau-de-toilette-za-m-ze-75-ml_z1275481/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165827/photo.desktop.bg?1796944932",
+  "price": 23,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Мъжка тоалетна вода",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "male",
+  "concentration": "EDT",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Laura%20Biagiotti%20Roma%20Uomo",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1281606",
+  "shop": "parfimo",
+  "brand": "Lacoste",
+  "name": "L.12.12 Rose комплект за жени Eau de Parfum 50 ml + Лосион за тяло 100 ml",
+  "url": "https://parfimo.bg/lacoste-l-12-12-rose-komplekt-za-zeni-eau-de-parfum-50-ml-losion-za-talo-100-ml_z1281606/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165945/photo.desktop.bg?1797090716",
+  "price": 27.5,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Дамски подаръчен комплект EDP",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "female",
+  "concentration": "EDP",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20L.12.12%20Rose",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1281613",
+  "shop": "parfimo",
+  "brand": "Lacoste",
+  "name": "Original комплект за мъже Eau de Parfum 60 ml + Душ гел 100 ml",
+  "url": "https://parfimo.bg/lacoste-original-komplekt-za-m-ze-eau-de-parfum-60-ml-dus-gel-100-ml_z1281613/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165953/photo.desktop.bg?1797092497",
+  "price": 30,
+  "oldPrice": null,
+  "discount": "-9 %",
+  "currency": "EUR",
+  "available": true,
+  "type": "Мъжки подаръчен комплект EDP",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "male",
+  "concentration": "EDP",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20Original",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1082944",
+  "shop": "parfimo",
+  "brand": "Lacoste",
+  "name": "L.12.12 Blanc комплект за мъже Eau de Toilette 100 ml + Eau de Toilette 7,5 ml + Душ гел 100",
+  "url": "https://parfimo.bg/lacoste-l-12-12-blanc-komplekt-za-m-ze-eau-de-toilette-100-ml-eau-de-toilette-7-5-ml-dus-gel-100_z1082944/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165942/photo.desktop.bg?1797090716",
+  "price": 39,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Мъжки подаръчен комплект EDT",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "male",
+  "concentration": "EDT",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20L.12.12%20Blanc",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1274154",
+  "shop": "parfimo",
+  "brand": "Filippo Sorcinelli",
+  "name": "Ruah Парфюмен екстракт 50 ml",
+  "url": "https://parfimo.bg/filippo-sorcinelli-ruah-parfumen-ekstrakt-50-ml_z1274154/",
+  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
+  "price": 97.5,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Extrait de Parfum унисекс",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "unisex",
+  "concentration": "Extrait",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Filippo%20Sorcinelli%20Ruah",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1275489",
+  "shop": "parfimo",
+  "brand": "Trussardi",
+  "name": "My Name Eau de Parfum за жени 30 ml",
+  "url": "https://parfimo.bg/trussardi-my-name-eau-de-parfum-za-zeni-30-ml_z1275489/",
+  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
+  "price": 20.5,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Дамска парфюмна вода",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "female",
+  "concentration": "EDP",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Trussardi%20My%20Name",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1276738",
+  "shop": "parfimo",
+  "brand": "Acqua Di Parma",
+  "name": "Blu Mediterraneo Mirto di Panarea Eau de Toilette 100 ml",
+  "url": "https://parfimo.bg/acqua-di-parma-blu-mediterraneo-mirto-di-panarea-eau-de-toilette-100-ml_z1276738/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165641/photo.desktop.bg?1796653316",
+  "price": 73.5,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Тоалетна вода UNISEX",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "unisex",
+  "concentration": "EDT",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Acqua%20Di%20Parma%20Blu%20Mediterraneo%20Mirto%20di%20Panarea",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1281612",
+  "shop": "parfimo",
+  "brand": "Moschino",
+  "name": "Toy 2 Bubble Gum комплект за жени Eau de Toilette 50 ml + Душ гел 50 ml + Лосион за тяло 50",
+  "url": "https://parfimo.bg/moschino-toy-2-bubble-gum-komplekt-za-zeni-eau-de-toilette-50-ml-dus-gel-50-ml-losion-za-talo-50_z1281612/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165929/photo.desktop.bg?1797089221",
+  "price": 41.5,
+  "oldPrice": null,
+  "discount": "-10 %",
+  "currency": "EUR",
+  "available": true,
+  "type": "Дамски подаръчен комплект EDT",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "female",
+  "concentration": "EDT",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Moschino%20Toy%202%20Bubble%20Gum",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:792175",
+  "shop": "parfimo",
+  "brand": "Estée Lauder",
+  "name": "Bronze Goddess EDT 2019 Eau de Toilette за жени 50 ml",
+  "url": "https://parfimo.bg/estee-lauder-bronze-goddess-edt-2019-eau-de-toilette-za-zeni-50-ml_z792175/",
+  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
+  "price": 27.5,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Дамска тоалетна вода",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "female",
+  "concentration": "EDT",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Est%C3%A9e%20Lauder%20Bronze%20Goddess%202019",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1089989",
+  "shop": "parfimo",
+  "brand": "Arabiyat Prestige",
+  "name": "Al Noor Парфюмна вода 100 ml",
+  "url": "https://parfimo.bg/arabiyat-prestige-al-noor-parfumna-voda-100-ml_z1089989/",
+  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
+  "price": 39.33,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Парфюмна вода UNISEX",
+  "labels": [
+   "Нов продукт",
+   "Арабски аромати"
+  ],
+  "shopRating": null,
+  "gender": "unisex",
+  "concentration": "EDP",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Arabiyat%20Prestige%20Al%20Noor",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1220183",
+  "shop": "parfimo",
+  "brand": "Tom Ford",
+  "name": "Soleil Neige Парфюмна вода 100 ml",
+  "url": "https://parfimo.bg/tom-ford-soleil-neige-parfumna-voda-100-ml_z1220183/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165819/photo.desktop.bg?1796919676",
+  "price": 148,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Парфюмна вода UNISEX",
+  "labels": [
+   "Нов продукт",
+   "Безплатна доставка"
+  ],
+  "shopRating": 5,
+  "gender": "unisex",
+  "concentration": "EDP",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Tom%20Ford%20Soleil%20Neige",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1235792",
+  "shop": "parfimo",
+  "brand": "Nina Ricci",
+  "name": "Nina Eau de Parfum за жени 50 ml",
+  "url": "https://parfimo.bg/nina-ricci-nina-eau-de-parfum-za-zeni-50-ml_z1235792/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165905/photo.desktop.bg?1797087766",
+  "price": 61,
+  "oldPrice": null,
+  "discount": null,
+  "currency": "EUR",
+  "available": true,
+  "type": "Дамска парфюмна вода",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "female",
+  "concentration": "EDP",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nina%20Ricci%20Nina",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
+  "id": "parfimo:1247698",
+  "shop": "parfimo",
+  "brand": "Carolina Herrera",
+  "name": "La Bomba Intensa Презареждаема парфюмна вода за жени 50 ml",
+  "url": "https://parfimo.bg/carolina-herrera-la-bomba-intensa-prezarezdaema-parfumna-voda-za-zeni-50-ml_z1247698/",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165918/photo.desktop.bg?1797087766",
+  "price": 71.5,
+  "oldPrice": null,
+  "discount": "-13 %",
+  "currency": "EUR",
+  "available": true,
+  "type": "Дамска парфюмна вода презареждаема",
+  "labels": [
+   "Нов продукт"
+  ],
+  "shopRating": null,
+  "gender": "female",
+  "concentration": "EDP",
+  "fragranticaSearch": "https://www.fragrantica.com/search/?query=Carolina%20Herrera%20La%20Bomba%20Intensa",
+  "firstSeen": "2026-12-13T08:26:40.476Z",
+  "baseline": false,
+  "lastSeen": "2026-12-13T08:26:40.476Z"
+ },
+ {
   "id": "parfimo:1272263",
   "shop": "parfimo",
   "brand": "Khadlaj",
@@ -22,7 +361,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Khadlaj%20Onyx%20Galaxy",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1242532",
@@ -46,7 +385,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jo%20Malone%20English%20Pear%20%26%20Sweet%20Pea",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1252867",
@@ -54,10 +393,10 @@
   "brand": "Jean Paul Gaultier",
   "name": "La Favorite Eau de Parfum за жени 100 ml",
   "url": "https://parfimo.bg/jean-paul-gaultier-la-favorite-eau-de-parfum-za-zeni-100-ml_z1252867/",
-  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 89.5,
+  "image": "https://data.parfimo.bg/photo/product_catalog/165911/photo.desktop.bg?1797087766",
+  "price": 110,
   "oldPrice": null,
-  "discount": "-5 %",
+  "discount": null,
   "currency": "EUR",
   "available": true,
   "type": "Дамска парфюмна вода",
@@ -70,7 +409,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jean%20Paul%20Gaultier%20La%20Favorite",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275628",
@@ -94,7 +433,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nusuk%20Ateeq",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1281550",
@@ -118,7 +457,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Banderas%20Power%20of%20Seduction",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:758072",
@@ -127,9 +466,9 @@
   "name": "Pure Musc For Her Eau de Parfum ТЕСТЕР за жени 100 ml",
   "url": "https://parfimo.bg/narciso-rodriguez-pure-musc-for-her-eau-de-parfum-tester-za-zeni-100-ml_z758072/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 59.5,
+  "price": 53.5,
   "oldPrice": null,
-  "discount": null,
+  "discount": "-10 %",
   "currency": "EUR",
   "available": true,
   "type": "Eau de Parfum за жени ТЕСТЕР",
@@ -142,7 +481,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Narciso%20Rodriguez%20Pure%20Musc%20For%20Her",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:906364",
@@ -166,7 +505,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Cristiano%20Ronaldo%20CR7%20Fearless",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1026762",
@@ -175,9 +514,9 @@
   "name": "Very Irrésistible Eau de Parfum ТЕСТЕР за жени 80 ml",
   "url": "https://parfimo.bg/givenchy-very-irresistible-eau-de-parfum-tester-za-zeni-80-ml_z1026762/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 48.5,
+  "price": 49,
   "oldPrice": null,
-  "discount": "-10 %",
+  "discount": null,
   "currency": "EUR",
   "available": true,
   "type": "Eau de Parfum за жени ТЕСТЕР",
@@ -190,7 +529,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Givenchy%20Very%20Irr%C3%A9sistible",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1094936",
@@ -199,14 +538,15 @@
   "name": "Mirto di Panarea La Riserva Парфюмна вода 50 ml",
   "url": "https://parfimo.bg/acqua-di-parma-mirto-di-panarea-la-riserva-parfumna-voda-50-ml_z1094936/",
   "image": "https://data.parfimo.bg/photo/product_catalog/164595/photo.desktop.bg?1795179157",
-  "price": 105,
+  "price": 120.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
   "available": true,
   "type": "Парфюмна вода UNISEX",
   "labels": [
-   "Нов продукт"
+   "Нов продукт",
+   "Безплатна доставка"
   ],
   "shopRating": null,
   "gender": "unisex",
@@ -214,7 +554,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Acqua%20Di%20Parma%20Mirto%20di%20Panarea%20La%20Riserva",
   "firstSeen": "2026-12-12T08:02:25.992Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1274128",
@@ -223,7 +563,7 @@
   "name": "Falcon Leather Парфюмна вода 100 ml",
   "url": "https://parfimo.bg/matiere-premiere-falcon-leather-parfumna-voda-100-ml_z1274128/",
   "image": "https://data.parfimo.bg/photo/product_catalog/94243/photo.desktop.bg?1789619165",
-  "price": 166.5,
+  "price": 169,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -239,7 +579,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Matiere%20Premiere%20Falcon%20Leather",
   "firstSeen": "2026-12-11T08:17:43.781Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1257981",
@@ -263,7 +603,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Michael%20Kors%20Pour%20Homme%20Green%20Infinity",
   "firstSeen": "2026-12-11T08:17:43.781Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1270696",
@@ -287,7 +627,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Monotheme%20Rose%20Oud",
   "firstSeen": "2026-12-11T08:17:43.781Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275443",
@@ -312,7 +652,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Armaf%20Miss%20Armaf%20Mystique",
   "firstSeen": "2026-12-11T08:17:43.781Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275485",
@@ -336,7 +676,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Laura%20Biagiotti%20Roma%20Uomo",
   "firstSeen": "2026-12-11T08:17:43.781Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1278144",
@@ -361,7 +701,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Armaf%20Odyssey%20Pink%20Ven%C3%B6m",
   "firstSeen": "2026-12-11T08:17:43.781Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1214777",
@@ -369,10 +709,10 @@
   "brand": "Moncler",
   "name": "Moncler Sunrise pour Femme комплект за жени Eau de Parfum 100 ml + Душ гел 100 ml + Крем за",
   "url": "https://parfimo.bg/moncler-moncler-sunrise-pour-femme-komplekt-za-zeni-eau-de-parfum-100-ml-dus-gel-100-ml-krem-za_z1214777/",
-  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 47,
+  "image": "https://data.parfimo.bg/photo/product_catalog/165950/photo.desktop.bg?1797092497",
+  "price": 47.5,
   "oldPrice": null,
-  "discount": null,
+  "discount": "-9 %",
   "currency": "EUR",
   "available": true,
   "type": "Дамски подаръчен комплект EDP",
@@ -385,7 +725,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Moncler%20Moncler%20Sunrise%20pour%20Femme",
   "firstSeen": "2026-12-11T08:17:43.781Z",
   "baseline": false,
-  "lastSeen": "2026-12-11T08:17:43.781Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1236066",
@@ -394,9 +734,9 @@
   "name": "Lannosea Парфюм 100 ml",
   "url": "https://parfimo.bg/boadicea-the-victorious-lannosea-parfum-100-ml_z1236066/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165848/photo.desktop.bg?1796947366",
-  "price": 296.5,
+  "price": 302.5,
   "oldPrice": null,
-  "discount": "-7 %",
+  "discount": null,
   "currency": "EUR",
   "available": true,
   "type": "Чист парфюм UNISEX",
@@ -410,7 +750,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Boadicea%20the%20Victorious%20Lannosea",
   "firstSeen": "2026-12-11T08:17:43.781Z",
   "baseline": false,
-  "lastSeen": "2026-12-11T08:17:43.781Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1250679",
@@ -419,7 +759,7 @@
   "name": "Verveine Agrumes 2015 Eau de Toilette 75 ml",
   "url": "https://parfimo.bg/l-occitane-verveine-agrumes-2015-eau-de-toilette-75-ml_z1250679/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165663/photo.desktop.bg?1796658719",
-  "price": 41.5,
+  "price": 40.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -434,7 +774,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=L'Occitane%20Verveine%20Agrumes%202015",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1258768",
@@ -467,7 +807,7 @@
   "name": "Cuirs Eau de Parfum ТЕСТЕР 15 ml",
   "url": "https://parfimo.bg/carner-barcelona-cuirs-eau-de-parfum-tester-15-ml_z1275445/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 19,
+  "price": 19.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -482,7 +822,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Carner%20Barcelona%20Cuirs",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1278184",
@@ -491,9 +831,9 @@
   "name": "English Lavender Eau de Toilette ТЕСТЕР 75 ml",
   "url": "https://parfimo.bg/atkinsons-english-lavender-eau-de-toilette-tester-75-ml_z1278184/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 12,
+  "price": 12.5,
   "oldPrice": null,
-  "discount": "-20 %",
+  "discount": null,
   "currency": "EUR",
   "available": true,
   "type": "Eau de Toilette ТЕСТЕР",
@@ -506,7 +846,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Atkinsons%20English%20Lavender",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1094937",
@@ -515,7 +855,7 @@
   "name": "Mirto di Panarea La Riserva Парфюмна вода 100 ml",
   "url": "https://parfimo.bg/acqua-di-parma-mirto-di-panarea-la-riserva-parfumna-voda-100-ml_z1094937/",
   "image": "https://data.parfimo.bg/photo/product_catalog/164598/photo.desktop.bg?1795179157",
-  "price": 142,
+  "price": 137,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -531,7 +871,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Acqua%20Di%20Parma%20Mirto%20di%20Panarea%20La%20Riserva",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1159857",
@@ -540,7 +880,7 @@
   "name": "Pour Femme Oud Oriental Eau de Parfum ТЕСТЕР за жени 100 ml",
   "url": "https://parfimo.bg/versace-pour-femme-oud-oriental-eau-de-parfum-tester-za-zeni-100-ml_z1159857/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 74,
+  "price": 65.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -555,7 +895,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Versace%20Pour%20Femme%20Oud%20Oriental",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-11T08:17:43.781Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1238167",
@@ -579,7 +919,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20Original%20Aqua",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-10T08:34:24.791Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1251974",
@@ -587,10 +927,10 @@
   "brand": "Rabanne",
   "name": "Million Red For Her Парфюм за жени 50 ml",
   "url": "https://parfimo.bg/rabanne-million-red-for-her-parfum-za-zeni-50-ml_z1251974/",
-  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 70,
+  "image": "https://data.parfimo.bg/photo/product_catalog/165909/photo.desktop.bg?1797087766",
+  "price": 88,
   "oldPrice": null,
-  "discount": "-9 %",
+  "discount": null,
   "currency": "EUR",
   "available": true,
   "type": "Дамски парфюм",
@@ -603,7 +943,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Rabanne%20Million%20Red%20For%20Her",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-10T08:34:24.791Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11885013303637",
@@ -629,7 +969,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Hugo%20Boss%20The%20Scent%20For%20Her%20Intense",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11885039878485",
@@ -654,7 +994,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Hugo%20Boss%20The%20Scent%20For%20Her",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11885013270869",
@@ -679,7 +1019,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Arabiyat%20Prestige%20Sugarcane%20Vanilla",
   "firstSeen": "2026-12-10T08:34:24.791Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275619",
@@ -703,7 +1043,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20Original%20Intense",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1273142",
@@ -736,7 +1076,7 @@
   "name": "Intuition Eau de Parfum за мъже 50 ml",
   "url": "https://parfimo.bg/aramis-intuition-eau-de-parfum-za-m-ze-50-ml_z1214755/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165639/photo.desktop.bg?1796653316",
-  "price": 39.5,
+  "price": 40,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -751,7 +1091,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Aramis%20Intuition",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1252833",
@@ -775,7 +1115,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Givenchy%20Gentleman%20Bois%C3%A9e",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1277834",
@@ -799,7 +1139,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jo%20Malone%20Silver%20Birch%20%26%20Lavender",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1278168",
@@ -824,7 +1164,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Armaf%20Odyssey%20Toro",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1094938",
@@ -849,7 +1189,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Acqua%20Di%20Parma%20Mirto%20di%20Panarea%20La%20Riserva",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1118995",
@@ -858,7 +1198,7 @@
   "name": "Tennis Club Eau de Parfum ТЕСТЕР 100 ml",
   "url": "https://parfimo.bg/carner-barcelona-tennis-club-eau-de-parfum-tester-100-ml_z1118995/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 65.5,
+  "price": 67,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -873,7 +1213,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Carner%20Barcelona%20Tennis%20Club",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-11T08:17:43.781Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1118996",
@@ -882,7 +1222,7 @@
   "name": "Rock Star Eau de Parfum ТЕСТЕР 100 ml",
   "url": "https://parfimo.bg/carner-barcelona-rock-star-eau-de-parfum-tester-100-ml_z1118996/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 72,
+  "price": 95,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -897,7 +1237,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Carner%20Barcelona%20Rock%20Star",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-11T08:17:43.781Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1119496",
@@ -921,7 +1261,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=HEMEL%20Blissful",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-11T08:17:43.781Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1122316",
@@ -970,7 +1310,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Matin%20Martin%20Raa%20d",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-11T08:17:43.781Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1229520",
@@ -978,7 +1318,7 @@
   "brand": "Rabanne",
   "name": "1 Million Night Elixir Парфюм за мъже 100 ml",
   "url": "https://parfimo.bg/rabanne-1-million-night-elixir-parfum-za-m-ze-100-ml_z1229520/",
-  "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
+  "image": "https://data.parfimo.bg/photo/product_catalog/165898/photo.desktop.bg?1797085323",
   "price": 104,
   "oldPrice": null,
   "discount": null,
@@ -994,7 +1334,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Rabanne%201%20Million%20Night%20Elixir",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1252876",
@@ -1044,7 +1384,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Van%20Cleef%20%26%20Arpels%20Collection%20Extraordinaire%20Santal%20Blanc",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11489041908053",
@@ -1069,7 +1409,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Mugler%20Angel%20Elixir",
   "firstSeen": "2026-12-09T08:21:04.624Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1233227",
@@ -1093,7 +1433,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Montblanc%20Neroli%20Letters",
   "firstSeen": "2026-12-08T07:47:52.800Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1119497",
@@ -1117,7 +1457,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=HEMEL%20Gratitude",
   "firstSeen": "2026-12-08T07:47:52.800Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1215888",
@@ -1141,7 +1481,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Cristiano%20Ronaldo%20CR7%20Energy",
   "firstSeen": "2026-12-08T07:47:52.800Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1225003",
@@ -1165,7 +1505,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Montblanc%20Legend%20Elixir",
   "firstSeen": "2026-12-08T07:47:52.800Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1246550",
@@ -1189,7 +1529,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20Eau%20de%20Lacoste%20L.12.12%20Bleu",
   "firstSeen": "2026-12-07T08:03:26.861Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:789703",
@@ -1237,7 +1577,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=L'Occitane%20Verveine",
   "firstSeen": "2026-12-07T08:03:26.861Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1273167",
@@ -1286,7 +1626,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Liquides%20Imaginaires%20Desert%20Suave",
   "firstSeen": "2026-12-07T08:03:26.861Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275473",
@@ -1295,7 +1635,7 @@
   "name": "The One Gold комплект за жени Парфюмна вода Intense 75 ml + Парфюмна вода миниатюра Th",
   "url": "https://parfimo.bg/dolce-gabbana-the-one-gold-komplekt-za-zeni-parfumna-voda-intense-75-ml-parfumna-voda-miniatura-th_z1275473/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165789/photo.desktop.bg?1796916118",
-  "price": 68,
+  "price": 66.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -1310,7 +1650,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Dolce%26Gabbana%20The%20One%20Gold",
   "firstSeen": "2026-12-07T08:03:26.861Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275618",
@@ -1334,7 +1674,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20Original%20Intense",
   "firstSeen": "2026-12-07T08:03:26.861Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1277780",
@@ -1358,7 +1698,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Hugo%20Boss%20Boss%20Bottled%20Night%20BOSS",
   "firstSeen": "2026-12-07T08:03:26.861Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1277830",
@@ -1367,7 +1707,7 @@
   "name": "Scandal комплект за жени Eau de Parfum 50 ml + Парфюмна вода миниатюра 10 ml",
   "url": "https://parfimo.bg/jean-paul-gaultier-scandal-komplekt-za-zeni-eau-de-parfum-50-ml-parfumna-voda-miniatura-10-ml_z1277830/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 62.5,
+  "price": 63.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -1382,7 +1722,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jean%20Paul%20Gaultier%20Scandal",
   "firstSeen": "2026-12-07T08:03:26.861Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1005007",
@@ -1479,7 +1819,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Dolce%26Gabbana%20Devotion",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1246551",
@@ -1503,7 +1843,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20Eau%20de%20Lacoste%20L.12.12%20Bleu",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1249391",
@@ -1575,7 +1915,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Marc%20Jacobs%20Daisy%20Eau%20So%20Fresh",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:733992",
@@ -1584,7 +1924,7 @@
   "name": "Consort Парфюмна вода 100 ml",
   "url": "https://parfimo.bg/boadicea-the-victorious-consort-parfumna-voda-100-ml_z733992/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165858/photo.desktop.bg?1796947366",
-  "price": 234.5,
+  "price": 245.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -1600,7 +1940,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Boadicea%20the%20Victorious%20Consort",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:904439",
@@ -1625,7 +1965,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Bvlgari%20Le%20Gemme%20Gyan",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:904549",
@@ -1649,7 +1989,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Loewe%20Aire%20Anthesis",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:912240",
@@ -1698,7 +2038,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nenuco%20Agua%20de%20Colonia",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:958959",
@@ -1722,7 +2062,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jo%20Milano%20Game%20of%20Spades%20Blind%20Bid",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1012236",
@@ -1746,7 +2086,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lanvin%20Modern%20Princess%20In%20Jeans",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1015855",
@@ -1794,7 +2134,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jimmy%20Choo%20Jimmy%20Choo%20Man%20Extreme",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1037589",
@@ -1843,7 +2183,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Maahir%20Legacy",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1094931",
@@ -1893,7 +2233,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Acqua%20Di%20Parma%20Arancia%20di%20Capri%20La%20Riserva",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1104225",
@@ -1917,7 +2257,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Acqua%20Di%20Parma%20Colonia%20Il%20Profumo",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1109154",
@@ -1926,7 +2266,7 @@
   "name": "Savane Di Seta Eau de Parfum ТЕСТЕР 100 ml",
   "url": "https://parfimo.bg/ferragamo-savane-di-seta-eau-de-parfum-tester-100-ml_z1109154/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 24.5,
+  "price": 23.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -1941,7 +2281,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Ferragamo%20Savane%20Di%20Seta",
   "firstSeen": "2026-12-06T07:39:27.914Z",
   "baseline": false,
-  "lastSeen": "2026-12-11T08:17:43.781Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1110989",
@@ -2063,7 +2403,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Emper%20Masterpiece%20Ambre%20Musc",
   "firstSeen": "2026-12-05T07:39:59.884Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1248373",
@@ -2072,7 +2412,7 @@
   "name": "Youth Eau de Parfum ТЕСТЕР 100 ml",
   "url": "https://parfimo.bg/zarkoperfume-youth-eau-de-parfum-tester-100-ml_z1248373/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165738/photo.desktop.bg?1796730965",
-  "price": 50,
+  "price": 50.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -2087,7 +2427,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=ZarkoPerfume%20Youth",
   "firstSeen": "2026-12-05T07:39:59.884Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1249344",
@@ -2145,7 +2485,7 @@
   "name": "Pour Femme Violet Sunset Eau de Parfum за жени 100 ml",
   "url": "https://parfimo.bg/michael-kors-pour-femme-violet-sunset-eau-de-parfum-za-zeni-100-ml_z1257979/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 47.5,
+  "price": 46,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -2160,7 +2500,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Michael%20Kors%20Pour%20Femme%20Violet%20Sunset",
   "firstSeen": "2026-12-05T07:39:59.884Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1267193",
@@ -2184,7 +2524,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Banderas%20Essence%20of%20Success",
   "firstSeen": "2026-12-05T07:39:59.884Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1273102",
@@ -2257,7 +2597,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Ferragamo%20Subtil%20pour%20Homme",
   "firstSeen": "2026-12-05T07:39:59.884Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275436",
@@ -2281,7 +2621,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Carner%20Barcelona%20Colmado%20200",
   "firstSeen": "2026-12-05T07:39:59.884Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275617",
@@ -2353,7 +2693,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Hugo%20Boss%20Boss%20Bottled%20Night%20Boss",
   "firstSeen": "2026-12-05T07:39:59.884Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1277851",
@@ -2402,7 +2742,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Trussardi%20Uomo%202011",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1277852",
@@ -2426,7 +2766,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jo%20Malone%20English%20Pear%20%26%20Sweet%20Pea",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1277827",
@@ -2450,7 +2790,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Rabanne%20Million%20Gold%20For%20Her",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1277835",
@@ -2475,7 +2815,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jo%20Malone%20Red%20Hibiscus%20Intense",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1274455",
@@ -2500,7 +2840,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Ameerat%20Al%20Arab",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1111141",
@@ -2549,7 +2889,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Dolce%26Gabbana%20The%20One",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1273140",
@@ -2582,7 +2922,7 @@
   "name": "Bo-Bo Eau de Parfum ТЕСТЕР 15 ml",
   "url": "https://parfimo.bg/carner-barcelona-bo-bo-eau-de-parfum-tester-15-ml_z1275446/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 19,
+  "price": 19.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -2597,7 +2937,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Carner%20Barcelona%20Bo-Bo",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1001479",
@@ -2622,7 +2962,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Ard%20Al%20Zaafaran%20Oud%2024%20Hours",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1112617",
@@ -2631,7 +2971,7 @@
   "name": "Rey Парфюмна вода 100 ml",
   "url": "https://parfimo.bg/maison-asrar-rey-parfumna-voda-100-ml_z1112617/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165593/photo.desktop.bg?1796296918",
-  "price": 44,
+  "price": 44.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -2647,7 +2987,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=MAISON%20ASRAR%20Rey",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1215889",
@@ -2656,7 +2996,7 @@
   "name": "CR7 Energy Eau de Toilette за мъже 50 ml",
   "url": "https://parfimo.bg/cristiano-ronaldo-cr7-energy-eau-de-toilette-za-m-ze-50-ml_z1215889/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 19,
+  "price": 18.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -2671,7 +3011,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Cristiano%20Ronaldo%20CR7%20Energy",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1228784",
@@ -2704,7 +3044,7 @@
   "name": "Legacy Парфюмна вода тестер за мъже 100 ml",
   "url": "https://parfimo.bg/cristiano-ronaldo-legacy-parfumna-voda-tester-za-m-ze-100-ml_z1236171/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 27,
+  "price": 27.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -2719,7 +3059,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Cristiano%20Ronaldo%20Legacy",
   "firstSeen": "2026-12-04T07:51:26.132Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275381",
@@ -2743,7 +3083,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Emanuel%20Ungaro%20Diva",
   "firstSeen": "2026-12-03T09:02:46.783Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1257982",
@@ -2752,7 +3092,7 @@
   "name": "Pour Homme Blue Dusk Eau de Parfum за мъже 100 ml",
   "url": "https://parfimo.bg/michael-kors-pour-homme-blue-dusk-eau-de-parfum-za-m-ze-100-ml_z1257982/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 46,
+  "price": 51,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -2767,7 +3107,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Michael%20Kors%20Pour%20Homme%20Blue%20Dusk",
   "firstSeen": "2026-12-03T09:02:46.783Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1277788",
@@ -2776,15 +3116,14 @@
   "name": "A.K.M. Парфюмен екстракт 50 ml",
   "url": "https://parfimo.bg/new-notes-a-k-m-parfumen-ekstrakt-50-ml_z1277788/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165818/photo.desktop.bg?1796917925",
-  "price": 122,
+  "price": 96.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
   "available": true,
   "type": "Extrait de Parfum унисекс",
   "labels": [
-   "Нов продукт",
-   "Безплатна доставка"
+   "Нов продукт"
   ],
   "shopRating": null,
   "gender": "unisex",
@@ -2792,7 +3131,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=New%20Notes%20A.K.M.",
   "firstSeen": "2026-12-03T09:02:46.783Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1119550",
@@ -2890,7 +3229,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=S.T.%20Dupont%20Pour%20Femme",
   "firstSeen": "2026-12-03T09:02:46.783Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11489148240213",
@@ -2915,7 +3254,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=S.T.%20Dupont%20Pour%20Homme",
   "firstSeen": "2026-12-03T09:02:46.783Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11489000685909",
@@ -2941,7 +3280,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=S.T.%20Dupont%20Essence%20Pure%20Pour%20Femme",
   "firstSeen": "2026-12-03T09:02:46.783Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11864731648341",
@@ -2966,7 +3305,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Zarkoperfume%20Cloud%20Collection%20No.1",
   "firstSeen": "2026-12-03T09:02:46.783Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1242673",
@@ -2990,7 +3329,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Tabac%20Original",
   "firstSeen": "2026-12-02T08:56:08.414Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1272626",
@@ -3062,7 +3401,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Dolce%26Gabbana%20Your%20Devotion%20Intense",
   "firstSeen": "2026-12-02T08:56:08.414Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:887340",
@@ -3086,7 +3425,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Victorinox%20Steel",
   "firstSeen": "2026-12-02T08:56:08.414Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1012235",
@@ -3110,7 +3449,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lanvin%20Modern%20Princess%20In%20Jeans",
   "firstSeen": "2026-12-02T08:56:08.414Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1272627",
@@ -3158,7 +3497,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Carner%20Barcelona%20Tardes",
   "firstSeen": "2026-12-01T08:54:40.566Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1018063",
@@ -3278,7 +3617,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Laura%20Biagiotti%20Laura",
   "firstSeen": "2026-12-01T08:54:40.566Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275490",
@@ -3302,7 +3641,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Trussardi%20My%20Land",
   "firstSeen": "2026-11-30T08:02:29.766Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1247408",
@@ -3326,7 +3665,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Karl%20Lagerfeld%20Urban%20Coral",
   "firstSeen": "2026-11-30T08:02:29.766Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1275479",
@@ -3335,7 +3674,7 @@
   "name": "Delicate Rose Eau de Toilette за жени 100 ml",
   "url": "https://parfimo.bg/trussardi-delicate-rose-eau-de-toilette-za-zeni-100-ml_z1275479/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 34,
+  "price": 34.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -3350,7 +3689,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Trussardi%20Delicate%20Rose",
   "firstSeen": "2026-11-30T08:02:29.766Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1209691",
@@ -3398,7 +3737,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Trussardi%20My%20Name",
   "firstSeen": "2026-11-30T08:02:29.766Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1267070",
@@ -3423,7 +3762,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Matiere%20Premiere%20Metal%20Lavender",
   "firstSeen": "2026-11-29T07:39:40.307Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1272963",
@@ -3642,7 +3981,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Gucci%20Flora%20Gorgeous%20Gardenia",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1005005",
@@ -3690,7 +4029,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Paris%20Madurai",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1236022",
@@ -3699,7 +4038,7 @@
   "name": "Ikonik Absolu Pour Homme Парфюм ТЕСТЕР за мъже 100 ml",
   "url": "https://parfimo.bg/karl-lagerfeld-ikonik-absolu-pour-homme-parfum-tester-za-m-ze-100-ml_z1236022/",
   "image": "https://data.parfimo.bg/photo/product_catalog/165734/photo.desktop.bg?1796730965",
-  "price": 38.5,
+  "price": 35.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -3714,7 +4053,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Karl%20Lagerfeld%20Ikonik%20Absolu%20Pour%20Homme",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1242462",
@@ -3773,7 +4112,7 @@
   "name": "Madurai Eau de Parfum ТЕСТЕР 75 ml",
   "url": "https://parfimo.bg/memo-paris-madurai-eau-de-parfum-tester-75-ml_z1115691/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 107,
+  "price": 107.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -3788,7 +4127,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Paris%20Madurai",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1115692",
@@ -3797,7 +4136,7 @@
   "name": "Odéon Eau de Parfum ТЕСТЕР 75 ml",
   "url": "https://parfimo.bg/memo-paris-odeon-eau-de-parfum-tester-75-ml_z1115692/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 110,
+  "price": 115.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -3812,7 +4151,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Paris%20Od%C3%A9on",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1237779",
@@ -3836,7 +4175,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Versace%20Pour%20Femme%20Dylan%20Blush%20Pink",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1261277",
@@ -3933,7 +4272,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Trussardi%20My%20Land",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1258719",
@@ -3957,7 +4296,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Tommy%20Bahama%20St.%20Barts%20Men",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852964069717",
@@ -3982,7 +4321,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Khadlaj%20Island",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852893520213",
@@ -4007,7 +4346,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Pana%20Dora%20Skara",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852893487445",
@@ -4032,7 +4371,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Pepe%20Jeans%20SoBold%20Intense%20For%20Him",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852893454677",
@@ -4058,7 +4397,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Philipp%20Plein%20No%20Limits%20Dark%20Platinum",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852693274965",
@@ -4083,7 +4422,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Juliette%20Has%20A%20Gun%20Powder%20Love",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852693242197",
@@ -4108,7 +4447,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Mancera%20Xplicit%20Vanilla",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852693209429",
@@ -4133,7 +4472,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Mancera%20Wood%20Season",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852693176661",
@@ -4158,7 +4497,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Petra%20Viola",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11852495159637",
@@ -4184,7 +4523,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Philly%20%26%20Phill%20Midnight%20on%20Maxstreet",
   "firstSeen": "2026-11-28T07:38:53.662Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:709685",
@@ -4338,7 +4677,7 @@
   "name": "Urban Green Eau de Parfum за мъже 100 ml",
   "url": "https://parfimo.bg/karl-lagerfeld-urban-green-eau-de-parfum-za-m-ze-100-ml_z1247409/",
   "image": "https://data.parfimo.bg/photo/product_catalog/164604/photo.desktop.bg?1795180888",
-  "price": 20,
+  "price": 20.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -4353,7 +4692,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Karl%20Lagerfeld%20Urban%20Green",
   "firstSeen": "2026-11-27T07:46:28.580Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11848477704533",
@@ -4378,7 +4717,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Christian%20Louboutin%20Fetiche%20L'Encens",
   "firstSeen": "2026-11-27T07:46:28.580Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1249444",
@@ -4451,7 +4790,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Falsafat",
   "firstSeen": "2026-11-26T07:48:27.496Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1238690",
@@ -4668,7 +5007,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=The%20House%20of%20Oud%20BonBon%20Pop",
   "firstSeen": "2026-11-26T07:48:27.496Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11845982388565",
@@ -4693,7 +5032,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Roja%20Parfums%20Enigma%20Pour%20Homme",
   "firstSeen": "2026-11-26T07:48:27.496Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11845982355797",
@@ -4718,7 +5057,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=The%20House%20of%20Oud%20Golden%20Powder",
   "firstSeen": "2026-11-26T07:48:27.496Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11845982323029",
@@ -4743,7 +5082,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Rabanne%201%20Million%20Golden%20Oud%20Intense",
   "firstSeen": "2026-11-26T07:48:27.496Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11845625217365",
@@ -4768,7 +5107,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=New%20Notes%20Akigala%20Mandarino",
   "firstSeen": "2026-11-26T07:48:27.496Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11845625184597",
@@ -4793,7 +5132,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Les%20Liquides%20Imaginaires%20Liquide%20Gold",
   "firstSeen": "2026-11-26T07:48:27.496Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1160723",
@@ -5082,7 +5421,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Dumont%20Paris%20Nitro%20Red%20Intensely",
   "firstSeen": "2026-11-24T07:44:32.154Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1248621",
@@ -5132,7 +5471,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=parfium-bg%20Roja%20Elysium%20Pour%20Homme",
   "firstSeen": "2026-11-24T07:44:32.154Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11838394499413",
@@ -5157,7 +5496,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Sospiro%20Viola",
   "firstSeen": "2026-11-24T07:44:32.154Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11838394532181",
@@ -5182,7 +5521,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Sospiro%20Viola",
   "firstSeen": "2026-11-24T07:44:32.154Z",
   "baseline": false,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:962847",
@@ -5374,7 +5713,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Laura%20Biagiotti%20Laura",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1273077",
@@ -7814,7 +8153,7 @@
   "name": "Reef 33 Парфюм 100 ml",
   "url": "https://parfimo.bg/reef-reef-33-parfum-100-ml_z985690/",
   "image": "https://data.parfimo.bg/photo/product_catalog/164881/photo.desktop.bg?1795688343",
-  "price": 63.5,
+  "price": 61.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -7829,7 +8168,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Reef%20Reef%2033",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1005006",
@@ -7862,7 +8201,7 @@
   "name": "Wolverine Eau de Toilette 100 ml",
   "url": "https://parfimo.bg/marvel-wolverine-eau-de-toilette-100-ml_z1042613/",
   "image": "https://parfimo.bg/data/tmp/2/0/0_2.webp?1793910224",
-  "price": 10,
+  "price": 9.5,
   "oldPrice": null,
   "discount": null,
   "currency": "EUR",
@@ -7877,7 +8216,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Marvel%20Wolverine",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfimo:1081087",
@@ -8556,7 +8895,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=S.T.%20Dupont%20Blanc",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11824858562901",
@@ -8581,7 +8920,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Ajmal%20Carbon",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11824858530133",
@@ -8606,7 +8945,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=BDK%20Parfums%20Impadia",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11821234389333",
@@ -8631,7 +8970,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Khamrah%20Mira",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817008267605",
@@ -8656,7 +8995,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Oud%20Scandalous%20Madness",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817008202069",
@@ -8681,7 +9020,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Surf%20the%20Ginger%20Wave",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817008103765",
@@ -8706,7 +9045,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Palm%20Oases",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817008038229",
@@ -8731,7 +9070,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Kite%20in%20Crystal%20Reef",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817007579477",
@@ -8756,7 +9095,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Criminal%20Lipstick",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817007546709",
@@ -8781,7 +9120,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Fico%20Nero",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817007513941",
@@ -8806,7 +9145,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Apricot%20Innocence",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817007415637",
@@ -8831,7 +9170,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Zest%20di%20Sorrento",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817007022421",
@@ -8856,7 +9195,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Mandorla%20del%20Sud",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006924117",
@@ -8881,7 +9220,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Venom%20-%20Secret%20of%20Shaman",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006825813",
@@ -8906,7 +9245,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Silver%20Marble",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006793045",
@@ -8931,7 +9270,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Vicebomb",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006432597",
@@ -8956,7 +9295,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Rose%20of%20Dangerous%20Flamenco",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006334293",
@@ -8981,7 +9320,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Ocean%20of%20a%20Midnight%20Moon",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006301525",
@@ -9006,7 +9345,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Born%20From%20Fire",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006268757",
@@ -9031,7 +9370,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Don't%20Ask%20Me%20Permission",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006104917",
@@ -9056,7 +9395,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Smoke%20of%20Desert",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817006039381",
@@ -9081,7 +9420,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Camouflage",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817005973845",
@@ -9106,7 +9445,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Sunplosion",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817005941077",
@@ -9131,7 +9470,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Tulum%20Junglescape",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817005711701",
@@ -9156,7 +9495,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Pacific%20Park",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817005678933",
@@ -9182,7 +9521,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Leisure%20in%20Paradise",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817005646165",
@@ -9208,7 +9547,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Malibu'%20Party%20in%20the%20Bay",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11817005613397",
@@ -9233,7 +9572,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Simone%20Andreoli%20Moorea",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11815501529429",
@@ -9258,7 +9597,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nasomatto%20Micodelirio",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11815501758805",
@@ -9284,7 +9623,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Tom%20Ford%20Eau%20de%20Grey%20Vetiver",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11815501660501",
@@ -9309,7 +9648,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Maison%20Alhambra%20Jean%20Lowe%20Azure",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11815501562197",
@@ -9334,7 +9673,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nishane%20Hesperide%20Colognise%20Cologne%20Extrait",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11815501594965",
@@ -9359,7 +9698,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Xerjoff%20K%20Blue%20Collection%20Holysm",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11815501496661",
@@ -9384,7 +9723,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jimmy%20Choo%20I%20Want%20Choo%20With%20Love",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11815501791573",
@@ -9409,7 +9748,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Xerjoff%20K%20Collection%20Layla",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11810335818069",
@@ -9434,7 +9773,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Roja%20Parfums%20Amber%20Aoud",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11803091403093",
@@ -9459,7 +9798,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Electimuss%20Vesper%20Reverie",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11803091370325",
@@ -9484,7 +9823,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Elie%20Saab%20L'Homme",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11795487588693",
@@ -9509,7 +9848,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=NL%20Beauty%20Sense%20Of%20Me",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11800983994709",
@@ -9534,7 +9873,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Afnan%20Lynked%20Forever",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11795217547605",
@@ -9559,7 +9898,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Baldessarini%20Bella",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11795029688661",
@@ -9584,7 +9923,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Armani%20Giorgio%20Armani%20Stronger%20With%20You%20Spices",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792387998037",
@@ -9609,7 +9948,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Jouri",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388063573",
@@ -9634,7 +9973,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Maison%20Alhambra%20Sceptre%20Malachite",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388096341",
@@ -9659,7 +9998,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Maahir%20Honor",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388129109",
@@ -9684,7 +10023,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Rasasi%20Hawas%20Verde",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388161877",
@@ -9710,7 +10049,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Laura%20Biagiotti%20Roma%20Uomo%20Nero%20Estremo%20Intense",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388292949",
@@ -9735,7 +10074,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Laura%20Biagiotti%20Roma%20Uomo%20Nero%20Estremo%20Intense",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388325717",
@@ -9760,7 +10099,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=M.%20Micallef%20Desir%20Toxic",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388391253",
@@ -9785,7 +10124,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Eau%20de%20Memo",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388555093",
@@ -9810,7 +10149,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Ilha%20do%20Mel",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388882773",
@@ -9835,7 +10174,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Paul%20Smith%20Women",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792389308757",
@@ -9860,7 +10199,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Roberto%20Cavalli%20Uomo",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388653397",
@@ -9885,7 +10224,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Moroccan%20Leather",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388686165",
@@ -9910,7 +10249,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Ocean%20Leather",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388784469",
@@ -9935,7 +10274,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Michael%20Kors%20Super%20Gorgeous%20Intense",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388817237",
@@ -9960,7 +10299,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Molinard%20Iris",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388850005",
@@ -9985,7 +10324,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nautica%20Pure%20Blue",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11747963076949",
@@ -10011,7 +10350,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Dolce%20%26%20Gabbana%20My%20Devotion%20Intense",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792389079381",
@@ -10036,7 +10375,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Roberto%20Cavalli%20Just%20Cavalli%20Wild%20Blue",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792389243221",
@@ -10061,7 +10400,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Roberto%20Cavalli%20Just%20Cavalli%20Wild%20Pink",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792389603669",
@@ -10086,7 +10425,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Salvatore%20Ferragamo%20Signorina%20Unica",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792389636437",
@@ -10111,7 +10450,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Tom%20Ford%20Private%20Blend%20Black%20Lacquer",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792389734741",
@@ -10138,7 +10477,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Tom%20Ford%20Private%20Blend%20Oud%20Voyager",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792389800277",
@@ -10163,7 +10502,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Victoria's%20Secret%20Just%20A%20Kiss",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792389046613",
@@ -10188,7 +10527,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Ralph%20Lauren%20Big%20Pony%202",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388948309",
@@ -10213,7 +10552,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Police%20Original",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388620629",
@@ -10238,7 +10577,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Irish%20Leather",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792388358485",
@@ -10263,7 +10602,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Memo%20Argentina",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792387965269",
@@ -10288,7 +10627,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Pride%20Eternal%20Vanille",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792387932501",
@@ -10313,7 +10652,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Jasoor",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11792387899733",
@@ -10338,7 +10677,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Atlas%20Glacial%20Valley",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11488954646869",
@@ -10363,7 +10702,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Initio%20Parfums%20Prives%20Blessed%20Baraka",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782716621141",
@@ -10388,7 +10727,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20Bella%20Vita",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495830357",
@@ -10413,7 +10752,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lancome%20Absolue%20Rose%20Or%20Die",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495600981",
@@ -10438,7 +10777,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lancome%20Absolue%20Rose%20On%20The%20Moon",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495535445",
@@ -10463,7 +10802,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lancome%20Absolue%20Le",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495502677",
@@ -10488,7 +10827,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lancome%20Absolue%206%20AM%20Rose",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495469909",
@@ -10513,7 +10852,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lancome%20Absolue%201001%20Roses",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495404373",
@@ -10538,7 +10877,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jacomo%20Le",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495306069",
@@ -10563,7 +10902,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jesus%20Del%20Pozo%20Halloween%20Kiss",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495240533",
@@ -10588,7 +10927,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20Iconic%20Blue",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495076693",
@@ -10613,7 +10952,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20Iconic%20For%20Women",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782494978389",
@@ -10638,7 +10977,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20Iconic%20For%20Men",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782494945621",
@@ -10663,7 +11002,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20La%20Mia%20Bella%20Vita",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782494880085",
@@ -10688,7 +11027,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20La%20Mia%20Bella%20Vita",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782494585173",
@@ -10713,7 +11052,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jacomo%20de%20Jacomo%20In%20White",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782494552405",
@@ -10738,7 +11077,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jacomo%20Silences%20In%20White%20Sublime",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782494519637",
@@ -10763,7 +11102,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Joop%20Femme",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782494486869",
@@ -10788,7 +11127,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lanvin%20Modern%20Princess%20In%20Jeans",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782495338837",
@@ -10813,7 +11152,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Jesus%20Del%20Pozo%20Halloween%20Kiss%20Sexy",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782280184149",
@@ -10838,7 +11177,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20Amore%20Napoli",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782280282453",
@@ -10863,7 +11202,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20Bella%20Vita%20Paradiso",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782280216917",
@@ -10888,7 +11227,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20Bella%20Vita",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782280151381",
@@ -10913,7 +11252,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Gucci%20The%20Voice%20of%20the%20Snake",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782280053077",
@@ -10938,7 +11277,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Floraiku%20Sound%20of%20a%20Ricochet",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782279987541",
@@ -10963,7 +11302,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Floraiku%20Sleeping%20On%20The%20Roof",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782279954773",
@@ -10988,7 +11327,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Floraiku%20Sand%20and%20Skin",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782279889237",
@@ -11013,7 +11352,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Floraiku%20AO",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782279758165",
@@ -11038,7 +11377,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Elizabeth%20Arden%20White%20Tea%20Eau%20Lilac",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782279496021",
@@ -11063,7 +11402,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Donna%20Karan%20DKNY%20Cashmere%20Mist",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782279463253",
@@ -11088,7 +11427,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Dolce%20%26%20Gabbana%20Light%20Blue%20Pour%20Femme",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782280380757",
@@ -11113,7 +11452,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Guess%20Gold",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782279430485",
@@ -11138,7 +11477,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Givenchy%20Insense%20Ultramarine",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782279397717",
@@ -11163,7 +11502,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Cristiano%20Ronaldo%20CR7%20Energy",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782049169749",
@@ -11188,7 +11527,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=By%20Kilian%20Love%20Don't%20Be%20Shy%20Extreme",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782049136981",
@@ -11213,7 +11552,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Bois%201920%20Parana",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782049104213",
@@ -11238,7 +11577,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Armaf%20Luna",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782049071445",
@@ -11263,7 +11602,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Armaf%20Infusion",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782049005909",
@@ -11288,7 +11627,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Armaf%20Cloud%209",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048973141",
@@ -11313,7 +11652,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Loulou%20Rose",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048940373",
@@ -11338,7 +11677,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Loulou%20Noir",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048907605",
@@ -11363,7 +11702,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Loulou%20Love",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048481621",
@@ -11388,7 +11727,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Loulou%20Joy",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048448853",
@@ -11413,7 +11752,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Chopard%20Jasmin%20Moghol",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048416085",
@@ -11438,7 +11777,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Chopard%20Aigle%20Imperial",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048350549",
@@ -11463,7 +11802,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=BMW%20Bergamood",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048317781",
@@ -11488,7 +11827,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Bentley%20Momentum%20Unlimited",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048252245",
@@ -11513,7 +11852,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Royal%20Musk",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048285013",
@@ -11538,7 +11877,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Bentley%20Infinite%20Intense",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048219477",
@@ -11563,7 +11902,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Opulent%20Sapphire",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048186709",
@@ -11588,7 +11927,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Opulent%20Saffron",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048153941",
@@ -11613,7 +11952,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Musk%20Maliki",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782048022869",
@@ -11638,7 +11977,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Musk%20Collection",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782047990101",
@@ -11663,7 +12002,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Fall%20In%20Love%20Pink",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782047957333",
@@ -11688,7 +12027,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Fall%20In%20Love%20Orange",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11782047924565",
@@ -11713,7 +12052,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Al%20Haramain%20Amber%20Musk",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11778026275157",
@@ -11739,7 +12078,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nishane%20Thorns%20Become%20Roses",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11778026242389",
@@ -11765,7 +12104,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Gucci%20Flora%20Gorgeous%20Gardenia%20Intense",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11778026209621",
@@ -11791,7 +12130,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Gucci%20Bloom%20Ambrosia%20d'Oro",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11775350702421",
@@ -11816,7 +12155,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Sospiro%20Mezzo",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11775350669653",
@@ -11841,7 +12180,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Sospiro%20Dolce%20Melodia",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11759868936533",
@@ -11866,7 +12205,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Hugo%20Boss%20Bottled%20Beyond%20For%20Her",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11751495369045",
@@ -11891,7 +12230,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=S.T.%20Dupont%20Noir",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753501229397",
@@ -11916,7 +12255,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Montale%20Aqua%20Palma",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753501196629",
@@ -11941,7 +12280,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Ra%20ed%20Intensely",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753501032789",
@@ -11966,7 +12305,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Fahad",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753501098325",
@@ -11991,7 +12330,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Atlas%20Canyon",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753501000021",
@@ -12016,7 +12355,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lacoste%20Original",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753451061589",
@@ -12041,7 +12380,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Mercedes%20Benz%20Club%20Black",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753451028821",
@@ -12066,7 +12405,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Mancera%20Mochi%20Musk",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450996053",
@@ -12091,7 +12430,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Issey%20Miyake%20L'Eau%20D'Issey%20Solar%20Violet%20Intense",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450963285",
@@ -12116,7 +12455,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Lattafa%20Badee%20Al%20Oud%20Black%20Exposed",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450930517",
@@ -12141,7 +12480,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Davidoff%20Cool%20Elixir%20Floral%20Vanilla",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450897749",
@@ -12168,7 +12507,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nishane%20Thorns%20Become%20Roses",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450799445",
@@ -12193,7 +12532,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Maison%20Alhambra%20Megara",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450733909",
@@ -12218,7 +12557,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Nasomatto%20Micodelirio",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450701141",
@@ -12243,7 +12582,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Initio%20Parfums%20Prives%20Wild%20Rush",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450668373",
@@ -12268,7 +12607,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Initio%20Parfums%20Prives%20Sugar%20Blast",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11753450602837",
@@ -12293,7 +12632,7 @@
   "fragranticaSearch": "https://www.fragrantica.com/search/?query=Parfums%20de%20Marly%20Athenais",
   "firstSeen": "2026-11-22T07:13:46.464Z",
   "baseline": true,
-  "lastSeen": "2026-12-12T08:02:25.992Z"
+  "lastSeen": "2026-12-13T08:26:40.476Z"
  },
  {
   "id": "parfium:11488650330453",
