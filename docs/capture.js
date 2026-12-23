@@ -20,9 +20,117 @@
   var abs = function (u) { try { return new URL(u, location.href).href; } catch (e) { return u; } };
   var num = function (s) { var m = String(s || '').replace(/,/g, '').match(/-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : null; };
 
+  var wait0 = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+  /* Veriyi sıkıştırıp uygulamaya URL hash'iyle gönder */
+  var sendToApp = async function (key, obj) {
+    var json = JSON.stringify(obj), payload;
+    try {
+      var cs = new Blob([json]).stream().pipeThrough(new CompressionStream('deflate-raw'));
+      var buf = new Uint8Array(await new Response(cs).arrayBuffer()), bin = '';
+      for (var i = 0; i < buf.length; i++) bin += String.fromCharCode(buf[i]);
+      payload = 'z' + btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    } catch (e) { payload = 'j' + encodeURIComponent(json); }
+    location.href = APP + '#' + key + '=' + payload;
+  };
+
+  /* ================= NOTINO: listeleme sayfasındaki ürünleri ve duyuru kodlarını al ================= */
+  if (/(^|\.)notino\./i.test(location.hostname)) {
+    /* tembel yüklenen kartlar için sayfayı aşağı kaydır */
+    var y0 = window.scrollY;
+    for (var st = 0; st < 25; st++) {
+      var b0 = window.scrollY;
+      window.scrollBy(0, Math.round(window.innerHeight * 0.9));
+      note.textContent = 'Parfüm Defteri: Notino taranıyor… ' + Math.min(99, Math.round(100 * (window.scrollY + window.innerHeight) / d.documentElement.scrollHeight)) + '%';
+      await wait0(400);
+      if (window.scrollY === b0) break;
+    }
+    await wait0(700);
+    window.scrollTo(0, y0);
+    note.textContent = 'Parfüm Defteri: ürünler okunuyor…';
+
+    var PRICE_RE = /(\d{1,4}(?:[ .]\d{3})*(?:[.,]\d{2}))\s?(€|лв\.?|eur|bgn)/i;
+    var priceOf = function (s) { var m = String(s || '').match(PRICE_RE); return m ? parseFloat(m[1].replace(/[ .](?=\d{3}\b)/g, '').replace(',', '.')) : null; };
+    var items = [], seenN = {};
+
+    /* 1) JSON-LD (ItemList / Product) */
+    $$('script[type="application/ld+json"]').forEach(function (s) {
+      var j; try { j = JSON.parse(s.textContent); } catch (e) { return; }
+      (Array.isArray(j) ? j : [j]).forEach(function (o) {
+        var list = o && (o.itemListElement || (o['@graph'] || []).filter(function (g) { return g['@type'] === 'Product'; }));
+        (list || []).forEach(function (el) {
+          var p = el.item || el;
+          if (!p || !p.name || !p.url) return;
+          var u = abs(p.url), id = new URL(u).pathname;
+          if (seenN[id]) return; seenN[id] = 1;
+          var off = Array.isArray(p.offers) ? p.offers[0] : p.offers || {};
+          items.push({ id: id, url: u, brand: (p.brand && (p.brand.name || p.brand)) || '', name: p.name, image: Array.isArray(p.image) ? p.image[0] : p.image || null, price: off.price ? parseFloat(off.price) : (off.lowPrice ? parseFloat(off.lowPrice) : null), src: 'ld' });
+        });
+      });
+    });
+
+    /* 2) Ürün kartları: resim içeren, notino ürün sayfasına giden bağlantılar */
+    var isProductHref = function (h) {
+      try { var u = new URL(h, location.href); } catch (e) { return false; }
+      if (!/notino\./i.test(u.hostname)) return false;
+      var segs = u.pathname.split('/').filter(Boolean);
+      return segs.length >= 2 && segs.length <= 3 && !/^(search|novinki|kategoria|brands?|marki|kosnitsa|cart|login|blog|saloni|promo|aktsii)/i.test(segs[0]);
+    };
+    $$('a[href]').forEach(function (a) {
+      if (!isProductHref(a.getAttribute('href'))) return;
+      var im = $('img', a);
+      if (!im) return;
+      var u = abs(a.getAttribute('href')).split('#')[0].split('?')[0], id = new URL(u).pathname;
+      if (seenN[id]) return;
+      /* kartı bul: fiyat yazısı içeren, başka ürün bağlantısı içermeyen en yakın kapsayıcı */
+      var card = a, g = 0;
+      while (card.parentElement && g++ < 6 && !PRICE_RE.test(txt(card))) card = card.parentElement;
+      if (!PRICE_RE.test(txt(card))) return;
+      var others = $$('a[href]', card).filter(function (x) { return isProductHref(x.getAttribute('href')) && abs(x.getAttribute('href')).split('?')[0] !== u; });
+      if (others.length > 1) return;
+      seenN[id] = 1;
+      var prices = (txt(card).match(new RegExp(PRICE_RE.source, 'gi')) || []).map(priceOf).filter(function (x) { return x != null; });
+      var del = $('del, s, [class*="oldprice" i], [class*="old-price" i], [class*="original" i], [class*="crossed" i], [class*="strike" i]', card);
+      var oldP = del ? priceOf(txt(del)) : null;
+      var price = prices.filter(function (p) { return p !== oldP; })[0] || prices[0] || null;
+      var disc = (txt(card).match(/-\s?\d{1,2}\s?%/) || [])[0] || null;
+      var src = im.getAttribute('src') || '';
+      if (!src || /^data:/.test(src)) src = im.getAttribute('data-src') || im.getAttribute('data-original') || src;
+      var ss = im.getAttribute('srcset') || im.getAttribute('data-srcset');
+      if ((!src || /^data:/.test(src)) && ss) src = ss.split(',').pop().trim().split(' ')[0];
+      /* marka / isim: başlık elemanları, yoksa resmin alt yazısı */
+      var hs = $$('h2, h3, h4, [class*="brand" i], [class*="name" i], [class*="title" i]', card).map(txt).filter(function (t) { return t && t.length < 80 && !PRICE_RE.test(t); });
+      var brand = hs[0] || '', name = hs.slice(1).filter(function (t) { return t !== brand; }).join(' ').slice(0, 120) || im.getAttribute('alt') || '';
+      if (!brand && im.getAttribute('alt')) { brand = ''; name = im.getAttribute('alt'); }
+      items.push({ id: id, url: u, brand: brand, name: name, image: src ? abs(src) : null, price: price, oldPrice: oldP && oldP !== price ? oldP : null, discount: disc ? disc.replace(/\s/g, '') : null, src: 'dom' });
+    });
+
+    /* 3) Sayfadaki indirim kodları (duyuru çubuğu, bannerlar) */
+    var text = txt(d.body);
+    var CODE_RE = /(?:промо[\s-]?код(?:а)?|код(?:а)?\s+за\s+отстъпка|с\s+код(?:а)?|код(?:а)?|promo\s*code|discount\s*code|code)\s*[:\-–—]?\s*["„“”'«»]?\s*([A-Z0-9][A-Z0-9_-]{2,19})\b/g;
+    var codes = [], seenC = {}, m;
+    while ((m = CODE_RE.exec(text))) {
+      var c = m[1];
+      if (seenC[c] || !/[A-Z]/.test(c) || /^(ДДС|EUR|BGN|FREE|CODE|PROMO)$/.test(c)) continue;
+      seenC[c] = 1;
+      var ctx = text.slice(Math.max(0, m.index - 90), m.index + m[0].length + 90);
+      var pct = ctx.match(/-?\s?(\d{1,2})\s?%/);
+      codes.push({ code: c, discount: pct ? '-' + pct[1] + '%' : null, app: /приложение|мобилн|\bapp\b/i.test(ctx), text: ctx });
+    }
+
+    var firstCard = (function () { var a = $$('a[href]').filter(function (x) { return isProductHref(x.getAttribute('href')) && $('img', x); })[0]; if (!a) return null; var c = a, g = 0; while (c.parentElement && g++ < 4) c = c.parentElement; return c.outerHTML.replace(/\s+/g, ' ').replace(/<svg[\s\S]*?<\/svg>/g, '<svg/>').slice(0, 3000); })();
+    var payloadN = {
+      v: 1, kind: 'notino', url: location.href.split('#')[0], title: d.title, capturedAt: new Date().toISOString(),
+      items: items.slice(0, 150), codes: codes.slice(0, 10),
+      debug: { ld: $$('script[type="application/ld+json"]').length, links: $$('a[href]').length, found: items.length, card: firstCard }
+    };
+    note.textContent = 'Parfüm Defteri açılıyor… (' + items.length + ' ürün' + (codes.length ? ', ' + codes.length + ' kod' : '') + ')';
+    await sendToApp('nimport', payloadN);
+    return;
+  }
+
   var idm = location.pathname.match(/\/perfume\/[^/]+\/.+-(\d+)\.html/);
   if (!/fragrantica\./.test(location.hostname) || !idm) {
-    note.textContent = 'Lütfen Fragrantica\'da bir parfüm sayfası açıp tekrar deneyin.';
+    note.textContent = 'Lütfen Fragrantica\'da bir parfüm sayfası ya da Notino\'da bir ürün listesi açıp tekrar deneyin.';
     setTimeout(function () { note.remove(); }, 4000);
     return;
   }

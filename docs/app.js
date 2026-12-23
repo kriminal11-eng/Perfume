@@ -3,7 +3,7 @@
 // Kişisel veriler (koleksiyon, wishlist, Fragrantica kayıtları): bu cihazın localStorage'ı.
 
 const KEY = 'pd.v1';
-const APP_VERSION = 17;
+const APP_VERSION = 18;
 const SHOPS = { parfium: 'Parfium', parfimo: 'Parfimo', notino: 'Notino' };
 const SEASONS = [
   ['winter', 'Kış'], ['spring', 'İlkbahar'], ['summer', 'Yaz'], ['fall', 'Sonbahar'],
@@ -20,8 +20,8 @@ const GENDER_TR = { female: 'Kadın', male: 'Erkek', unisex: 'Unisex', women: 'K
 
 // ---------- state ----------
 const defaults = () => ({
-  collection: [], wishlist: [], frag: {}, links: {}, myCodes: [],
-  lastVisit: null, lastCodesVisit: null, pendingLink: null, theme: 'auto', notify: false, chromeLinks: true,
+  collection: [], wishlist: [], frag: {}, links: {}, myCodes: [], notino: { items: {}, codes: {}, lastCapture: null }, queue: null,
+  lastVisit: null, lastCodesVisit: null, pendingLink: null, theme: 'auto', notify: false,
 });
 let S = load();
 let products = [], codes = [], meta = null;
@@ -75,9 +75,32 @@ function applyTheme() {
 async function loadData() {
   const bust = `?t=${Math.floor(Date.now() / 6e5)}`;
   const get = (f) => fetch(`data/${f}${bust}`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  [products, codes, meta] = await Promise.all([get('products.json'), get('codes.json'), get('meta.json')]);
-  products = products || [];
-  codes = codes || [];
+  [serverProducts, serverCodes, meta] = await Promise.all([get('products.json'), get('codes.json'), get('meta.json')]);
+  serverProducts = serverProducts || [];
+  serverCodes = serverCodes || [];
+  mergeLocal();
+}
+
+// Notino otomatik erişime kapalı: ürünleri ve kodları kullanıcı yer imiyle yakalar, burada (cihazda) saklanır
+// ve sunucu verisiyle birleştirilir.
+let serverProducts = [], serverCodes = [];
+const guessGenderLocal = (t = '') => {
+  t = t.toLowerCase();
+  if (/унисекс|unisex/.test(t)) return 'unisex';
+  if (/дамск|за жени|women/.test(t)) return 'female';
+  if (/мъжк|за мъже|\bmen\b/.test(t)) return 'male';
+  return null;
+};
+function mergeLocal() {
+  const N = S.notino || {};
+  const nItems = Object.values(N.items || {}).map((it) => ({
+    ...it, id: 'notino:' + it.id, shop: 'notino', currency: 'EUR', gender: guessGenderLocal(`${it.name} ${it.brand}`),
+    fragranticaSearch: fragSearch(`${it.brand || ''} ${(it.name || '').replace(/[\u0400-\u04FF]+/g, ' ')}`.replace(/\s+/g, ' ').trim()),
+  }));
+  products = [...serverProducts.filter((p) => p.shop !== 'notino'), ...nItems]
+    .sort((a, b) => (b.publishedAt || b.firstSeen || '').localeCompare(a.publishedAt || a.firstSeen || ''));
+  const nCodes = Object.values(N.codes || {}).map((c) => ({ ...c, id: 'notino:' + c.code, shop: 'notino', active: c.lastSeen === N.lastCapture }));
+  codes = [...serverCodes, ...nCodes].sort((a, b) => Number(!!b.active) - Number(!!a.active) || (b.firstSeen || '').localeCompare(a.firstSeen || ''));
 }
 
 const isNewSince = (p, ts) =>
@@ -134,6 +157,10 @@ function viewNew() {
   const st = meta?.status || {};
   const status = Object.entries(SHOPS).map(([k, label]) => {
     const s = st[k];
+    if (k === 'notino' && S.notino?.lastCapture) {
+      const n = Object.keys(S.notino.items || {}).length;
+      return `<a class="stat" href="${esc(s?.home || 'https://www.notino.bg/novinki/')}" target="_blank" rel="noopener" title="Notino’yu aç, yer imine dokun"><i class="dot"></i>${label}: ${n} · elle, ${fmtDate(S.notino.lastCapture)} · yenile ↗</a>`;
+    }
     if (!s) return `<span class="stat bad"><i class="dot"></i>${label}: veri yok</span>`;
     return s.ok
       ? `<span class="stat"><i class="dot"></i>${label}: ${s.count}</span>`
@@ -205,6 +232,7 @@ function viewList(which) {
       <div><h2 class="section">${title}</h2><div class="sub">${S[which].length} parfüm${which === 'wishlist' ? ' · not, dekant ve fiyat bilgisi ekleyebilirsin' : ''}</div></div>
       <button class="btn primary" data-add="${which}"><svg><use href="#i-plus"/></svg>Ekle</button>
     </div>
+    ${(() => { const miss = missingFrag(which).length; return miss ? `<div class="banner"><span><b>${miss}</b> parfümün Fragrantica bilgisi eksik. Sırayla doldur: her parfümün sayfası açılır, yer imine dokunursun, uygulama kaydedip sıradakini açar.</span><button class="btn small primary" data-queue="${which}">Başlat</button></div>` : ''; })()}
     ${items.length ? `<div class="list">${items.map(itemRow).join('')}</div>` : `
       <div class="empty"><svg><use href="#${which === 'collection' ? 'i-bottle' : 'i-heart'}"/></svg>
       <p>${which === 'collection' ? 'Elindeki parfümleri ekle. Fragrantica bağlantısını yapıştırman yeterli; fotoğraf otomatik gelir.' : 'Almak istediklerini buraya ekle. Yeniler sekmesinde ♡ ile de ekleyebilirsin.'}</p>
@@ -237,7 +265,7 @@ function viewCodes() {
       <button class="btn" data-addcode><svg><use href="#i-plus"/></svg>Kod ekle</button>
     </div>
     ${list.length ? `<div class="list">${list.map(codeCard).join('')}</div>` : `<div class="empty"><svg><use href="#i-tag"/></svg><p>Şu an bulunmuş bir kod yok. Bulunduğunda burada ve bildirimlerde göreceksin.</p></div>`}
-    <p class="sub" style="margin-top:16px">Notino.bg otomatik erişime kapalı olduğundan kodları taranamıyor; bulduğun kodları "Kod ekle" ile kaydedebilirsin.</p>`;
+    <p class="sub" style="margin-top:16px">Notino.bg otomatik erişime kapalı: Chrome’da Notino’yu açıp “parfumdefteri” yer imine dokununca sayfadaki kodlar da buraya gelir. Başka bir yerde gördüğün kodu “Kod ekle” ile kaydedebilirsin.</p>`;
 }
 
 function codeCard(c) {
@@ -661,6 +689,36 @@ function removeItem(u) {
   });
 }
 
+// ---------- sıradaki parfüm modu ----------
+function missingFrag(list) { return S[list].filter((i) => !fragFor(i)); }
+function queueStart(list) {
+  const uids = missingFrag(list).map((i) => i.uid);
+  if (!uids.length) return toast('Eksik parfüm yok');
+  S.queue = { list, uids, i: 0, startedAt: Date.now() };
+  save();
+  queueGo(false);
+}
+// Sıradaki, hâlâ Fragrantica bilgisi eksik olan parfüm (silinmiş ya da dolmuş olanları atlar)
+function queueNext(advance) {
+  const q = S.queue;
+  if (!q) return null;
+  while (q.i < q.uids.length) {
+    const it = itemByUid(q.uids[q.i]);
+    if (it && !fragFor(it)) return it;
+    q.i++;
+  }
+  return null;
+}
+function queueGo(sameTab) {
+  const it = queueNext();
+  if (!it) { S.queue = null; save(); closeSheet(); render(); return toast('Sıra tamamlandı ✓'); }
+  S.pendingLink = { uid: it.uid, at: Date.now() };
+  save();
+  const url = it.fragUrl || fragSearch(`${it.brand || ''} ${(it.name || '').replace(/[\u0400-\u04FF]+/g, ' ')}`.replace(/\s+/g, ' ').trim());
+  if (sameTab) location.href = url;
+  else window.open(url, '_blank', 'noopener');
+}
+
 function moveItem(u) {
   const x = itemByUid(u);
   if (!x) return;
@@ -691,7 +749,53 @@ async function decodePayload(p) {
   return JSON.parse(await new Response(stream).text());
 }
 
+// Notino yakalaması: yeni ürünleri işaretle, kodları birleştir
+async function handleNotinoImport(raw) {
+  let n;
+  try { n = await decodePayload(raw); } catch (e) { toast('Notino verisi okunamadı'); return false; }
+  if (n?.kind !== 'notino') return false;
+  const N = (S.notino = S.notino || { items: {}, codes: {}, lastCapture: null });
+  const first = !N.lastCapture;
+  const now = n.capturedAt || new Date().toISOString();
+  let fresh = 0;
+  for (const it of n.items || []) {
+    const prev = N.items[it.id];
+    if (!prev) { if (!first) fresh++; }
+    N.items[it.id] = { ...prev, ...it, firstSeen: prev?.firstSeen || now, baseline: prev ? prev.baseline : first, lastSeen: now };
+  }
+  for (const c of n.codes || []) {
+    const prev = N.codes[c.code];
+    N.codes[c.code] = { ...prev, ...c, source: n.url, firstSeen: prev?.firstSeen || now, lastSeen: now };
+  }
+  // 60 günden uzun süredir görülmeyenleri temizle
+  const cutoff = new Date(Date.now() - 60 * 864e5).toISOString();
+  for (const [k, v] of Object.entries(N.items)) if ((v.lastSeen || '') < cutoff) delete N.items[k];
+  N.lastCapture = now;
+  N.lastUrl = n.url;
+  N.debug = n.debug;
+  save();
+  mergeLocal();
+  tab = 'new';
+  filt.shop = 'notino';
+  render();
+  if (!(n.items || []).length) {
+    openSheet(`<h2 class="section">Notino’da ürün bulunamadı</h2>
+      <p>Sayfa okundu ama ürün kartı tanınmadı. Bir ürün listesi (ör. yeniler ya da parfümler) açıkken denediğinden emin ol.</p>
+      <p class="sub">Hâlâ olmuyorsa sayfa yapısını geliştiriciye gönder: <a href="${esc(notinoIssueUrl(n))}" target="_blank" rel="noopener">Notino tanısını gönder ↗</a> (GitHub’da “Create” de).</p>`);
+  } else {
+    toast(`Notino: ${(n.items || []).length} ürün okundu${first ? '' : `, ${fresh} yeni`}${(n.codes || []).length ? ` · ${(n.codes || []).length} kod` : ''}`);
+  }
+  return true;
+}
+function notinoIssueUrl(n) {
+  const fence = '`'.repeat(3);
+  const body = `Sayfa: ${n.url}\n\nBulunan: ${(n.items || []).length} ürün, ${(n.codes || []).length} kod\n\n${fence}json\n${JSON.stringify(n.debug || {}, null, 1).slice(0, 3500)}\n${fence}`;
+  return `https://github.com/kriminal11-eng/Perfume/issues/new?title=${encodeURIComponent('Notino tanı')}&body=${encodeURIComponent(body)}`;
+}
+
 async function handleImport() {
+  const nm = location.hash.match(/#nimport=(.+)$/);
+  if (nm) { history.replaceState(null, '', location.pathname + location.search); return handleNotinoImport(nm[1]); }
   const m = location.hash.match(/#fimport=(.+)$/);
   if (!m) return false;
   history.replaceState(null, '', location.pathname + location.search);
@@ -707,6 +811,36 @@ async function handleImport() {
     S.pendingLink = null;
   }
   save();
+  // Sıradaki parfüm modu: bu kayıt kuyruktaki parfüm içinse ilerle ve kısa bir süre sonra sıradakini aç
+  const q = S.queue;
+  if (q && pend?.uid && q.uids[q.i] === pend.uid) {
+    q.i++;
+    save();
+    tab = q.list;
+    render();
+    const nextItem = queueNext(false);
+    const done = q.i, total = q.uids.length;
+    if (!nextItem) {
+      S.queue = null; save();
+      openDetail('item', pend.uid);
+      toast(`Tamamlandı: ${total} parfümün Fragrantica bilgisi eklendi ✓`);
+      return true;
+    }
+    openSheet(`<h2 class="section">✓ ${esc(f.brand)} ${esc(f.name)} kaydedildi</h2>
+      <p class="sub">${done} / ${total} tamam. Sıradaki: <b>${esc(nextItem.brand)} ${esc(nextItem.name)}</b></p>
+      <p id="q-count" class="sub">3 saniye içinde Fragrantica sayfası açılıyor…</p>
+      <div class="btnrow"><button class="btn primary" data-qnext>Şimdi aç</button><button class="btn" data-qstop>Durdur</button></div>
+      <p class="sub">${nextItem.fragUrl ? 'Sayfa açılınca yer imine dokun.' : 'Arama sonucu açılacak: doğru parfümü seç, sonra yer imine dokun.'}</p>`);
+    let left = 3;
+    clearInterval(handleImport.t);
+    handleImport.t = setInterval(() => {
+      left--;
+      const el = $('#q-count');
+      if (el) el.textContent = `${left} saniye içinde Fragrantica sayfası açılıyor…`;
+      if (left <= 0) { clearInterval(handleImport.t); if (S.queue) queueGo(true); }
+    }, 1000);
+    return true;
+  }
   tab = 'library';
   render();
   if (pend?.uid) openDetail('item', pend.uid);
@@ -733,8 +867,8 @@ async function openSettings() {
   const notifyState = 'Notification' in window ? Notification.permission : 'unsupported';
   openSheet(`
     <h2 class="section">Ayarlar</h2>
-    <div class="block" id="howto"><h3>Fragrantica yer imi (bookmarklet)</h3>
-      <p class="sub">Fragrantica otomatik toplamaya kapalı; bu yüzden bilgiler <b>senin tarayıcında</b>, açtığın sayfadan alınır. Bir kez kur, sonra her parfüm sayfasında tek dokunuş.</p>
+    <div class="block" id="howto"><h3>Fragrantica / Notino yer imi (bookmarklet)</h3>
+      <p class="sub">Fragrantica ve Notino otomatik toplamaya kapalı; bu yüzden bilgiler <b>senin tarayıcında</b>, açtığın sayfadan alınır. Bir kez kur, sonra tek dokunuş: Fragrantica’da bir parfüm sayfasında notalar/oylar/yorumlar; Notino’da bir ürün listesinde (ör. yeniler) ürünler ve indirim kodları gelir.</p>
       <p><a class="bm" href="${esc(bm)}" onclick="event.preventDefault();alert('Bu düğmeyi yer imleri çubuğuna sürükleyin (masaüstü) veya aşağıdaki “Kodu kopyala” ile yer imi oluşturun.')">Parfüm Defteri’ne ekle</a></p>
       <ol class="sub" style="padding-left:18px">
         <li><b>Masaüstü:</b> Mor düğmeyi yer imleri çubuğuna sürükle.</li>
@@ -752,9 +886,8 @@ async function openSettings() {
       <p class="sub">Telefonuna anlık bildirim için günlük görev şunları yapar: (1) GitHub’da bir “issue” açar — GitHub mobil uygulaması bildirim gönderir; (2) isteğe bağlı Telegram botu ayarlarsan Telegram’dan mesaj atar. Uygulama açıldığında yeni ürün/kod varsa ayrıca burada bildirim gösterilir.</p>
       <button class="btn small" data-notify>${notifyState === 'granted' ? '✓ Tarayıcı bildirimleri açık' : 'Tarayıcı bildirimlerine izin ver'}</button>
     </div>
-    ${isAndroid() ? `<div class="block"><h3>Bağlantılar</h3>
-      <label class="check"><input type="checkbox" data-chromelinks ${S.chromeLinks ? 'checked' : ''}> Dış bağlantıları doğrudan Chrome’da aç</label>
-      <p class="sub">Açıkken Fragrantica ve mağaza bağlantıları üstte çubuklu küçük tarayıcı yerine doğrudan Chrome’da açılır; yer imi hemen kullanılabilir. Sorun olursa kapat.</p>
+    ${isStandalone() ? `<div class="block"><h3>Bağlantılar</h3>
+      <p class="sub">Ana ekrana “Yükle” ile kurulu uygulamada Android dış bağlantıları üstte çubuklu küçük tarayıcıda açar; orada yer imleri yoktur. Fragrantica / Notino eklerken ⋮ → “Chrome tarayıcıda aç” de, ya da uygulamayı ana ekrana “Kısayol oluştur” ile ekle: kısayol Chrome sekmesinde açılır ve bağlantılar doğrudan Chrome’da açılır.</p>
     </div>` : ''}
     <div class="block"><h3>Görünüm</h3>
       <div class="chips">${['auto', 'light', 'dark'].map((t) => `<button class="chip ${S.theme === t ? 'on' : ''}" data-theme="${t}">${{ auto: 'Otomatik', light: 'Açık', dark: 'Koyu' }[t]}</button>`).join('')}</div>
@@ -764,7 +897,7 @@ async function openSettings() {
       <div class="btnrow"><button class="btn small" data-export>Dışa aktar (.json)</button><label class="btn small">İçe aktar<input type="file" accept="application/json,.json" data-import hidden></label></div>
       <p class="sub">${S.collection.length} koleksiyon · ${S.wishlist.length} wishlist · ${Object.keys(S.frag).length} Fragrantica kaydı</p>
     </div>
-    <div class="block sub">Sürüm ${APP_VERSION} · Android: ${isAndroid() ? 'evet' : 'hayır'} · Kurulu uygulama: ${isStandalone() ? 'evet' : 'hayır'} · Chrome’a yönlendirme: ${isAndroidApp() && S.chromeLinks ? 'açık' : 'kapalı'}</div>
+    <div class="block sub">Sürüm ${APP_VERSION} · ${isStandalone() ? 'kurulu uygulama' : 'tarayıcı'}</div>
     <div class="block"><h3>Mağaza takibi</h3>
       <div class="status">${Object.entries(meta?.status || {}).map(([k, s]) => `<span class="stat ${s.ok ? '' : 'bad'}"><i class="dot"></i>${esc(s.label || k)}: ${s.ok ? s.count + ' ürün' : esc(s.error)}</span>`).join('') || '<span class="sub">Henüz çalışmadı</span>'}</div>
     </div>
@@ -878,6 +1011,9 @@ document.addEventListener('click', async (e) => {
     save(); return render();
   }
   if (d.delcode) { S.myCodes = S.myCodes.filter((c) => c.id !== d.delcode); save(); return render(); }
+  if (d.queue) return queueStart(d.queue);
+  if (d.qnext !== undefined) { clearInterval(handleImport.t); return queueGo(true); }
+  if (d.qstop !== undefined) { clearInterval(handleImport.t); S.queue = null; save(); closeSheet(); return toast('Sıra durduruldu'); }
   if (d.urladd) { addFromFragUrl(d.urladd, d.url); $('#fq-results').innerHTML = fragSearchResults(fragQuery); return; }
   if (d.debugcopy) {
     const f = S.frag[d.debugcopy];
@@ -901,33 +1037,12 @@ document.addEventListener('click', async (e) => {
     return openSettings();
   }
 });
-// Android'de ana ekrana kurulu uygulama dış bağlantıları "Custom Tab"da (üstte çubuklu küçük tarayıcı) açar.
-// intent:// adresiyle bağlantıyı doğrudan Chrome uygulamasına gönderiyoruz; Chrome yoksa normal adrese düşer.
-// "Masaüstü sitesi" modunda tarayıcı kendini Linux bilgisayar gibi tanıtır; dokunmatik + Linux'u da Android say.
-function isAndroid() {
-  return /Android/i.test(navigator.userAgent) || navigator.userAgentData?.platform === 'Android' ||
-    (/Linux/i.test(navigator.platform || navigator.userAgent) && matchMedia('(pointer: coarse)').matches);
-}
+// Ana ekrana kurulu (standalone) uygulama mı? Ayarlar'daki bağlantı ipucu için.
+// (Chrome'a intent:// ile yönlendirme denendi; Chrome kurulu uygulamadan gelen bağlantıyı yine küçük tarayıcıda açtığı için kaldırıldı.)
 function isStandalone() {
   return matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches ||
     matchMedia('(display-mode: minimal-ui)').matches || document.referrer.startsWith('android-app://');
 }
-function isAndroidApp() { return isAndroid() && isStandalone(); }
-function chromeIntent(url) {
-  const u = new URL(url);
-  return `intent://${u.host}${u.pathname}${u.search}${u.hash}#Intent;scheme=${u.protocol.replace(':', '')};package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(url)};end`;
-}
-document.addEventListener('click', (e) => {
-  if (e.defaultPrevented || !S.chromeLinks || !isAndroidApp()) return;
-  const a = e.target.closest('a[href]');
-  if (!a || a.target !== '_blank' || !/^https?:/i.test(a.href)) return;
-  if (new URL(a.href).origin === location.origin) return;
-  e.preventDefault();
-  location.href = chromeIntent(a.href);
-});
-document.addEventListener('change', (e) => {
-  if (e.target.matches('[data-chromelinks]')) { S.chromeLinks = e.target.checked; save(); toast(S.chromeLinks ? 'Bağlantılar Chrome’da açılacak' : 'Bağlantılar uygulama içinde açılacak'); }
-});
 document.addEventListener('input', (e) => {
   if (e.target.id !== 'fq') return;
   fragQuery = e.target.value;
