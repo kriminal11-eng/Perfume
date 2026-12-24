@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-24T14:05:32.052Z",
+ "lastRun": "2026-12-24T19:42:27.306Z",
  "status": {
   "parfium": {
    "ok": true,
-   "count": 128,
-   "at": "2026-12-24T14:05:32.052Z",
+   "count": 123,
+   "at": "2026-12-24T19:42:27.306Z",
    "label": "Parfium.bg",
    "home": "https://parfium.bg/collections/all?sort_by=created-descending"
   },
   "parfimo": {
    "ok": true,
    "count": 125,
-   "at": "2026-12-24T14:05:32.052Z",
+   "at": "2026-12-24T19:42:27.306Z",
    "label": "Parfimo.bg",
    "home": "https://parfimo.bg/parfyumi/?dynamic_filter[labels][8]=8"
   },
@@ -19,11 +19,11 @@
    "ok": false,
    "blocked": true,
    "error": "notino: Cloudflare bot koruması (otomatik erişim engelli)",
-   "at": "2026-12-24T14:05:32.052Z",
+   "at": "2026-12-24T19:42:27.306Z",
    "label": "Notino.bg",
    "home": "https://www.notino.bg/novinki/"
   }
  },
- "newToday": 3,
+ "newToday": 0,
  "newCodes": []
 }
