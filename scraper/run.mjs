@@ -31,6 +31,13 @@ async function main() {
   await fs.mkdir(STATE, { recursive: true });
   await fs.mkdir(OUT, { recursive: true });
 
+  // Geciken zamanlanmış çalıştırmalar üst üste binerse mağazaları gereksiz yere tekrar tarama.
+  const last = (await readJson(path.join(DATA, 'meta.json'), {})).lastRun;
+  if (process.env.GITHUB_EVENT_NAME === 'schedule' && last && Date.now() - Date.parse(last) < 2 * 36e5) {
+    console.log(`son tarama ${last}: 2 saatten yeni, atlanıyor`);
+    return;
+  }
+
   const seen = await readJson(path.join(STATE, 'seen.json'), {}); // id -> firstSeen
   const prevProducts = await readJson(path.join(DATA, 'products.json'), []);
   const prevCodes = await readJson(path.join(DATA, 'codes.json'), []);
