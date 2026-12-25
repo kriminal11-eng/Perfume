@@ -3,7 +3,7 @@
 // Kişisel veriler (koleksiyon, wishlist, Fragrantica kayıtları): bu cihazın localStorage'ı.
 
 const KEY = 'pd.v1';
-const APP_VERSION = 18;
+const APP_VERSION = 19;
 const SHOPS = { parfium: 'Parfium', parfimo: 'Parfimo', notino: 'Notino' };
 const SEASONS = [
   ['winter', 'Kış'], ['spring', 'İlkbahar'], ['summer', 'Yaz'], ['fall', 'Sonbahar'],
@@ -78,7 +78,61 @@ async function loadData() {
   [serverProducts, serverCodes, meta] = await Promise.all([get('products.json'), get('codes.json'), get('meta.json')]);
   serverProducts = serverProducts || [];
   serverCodes = serverCodes || [];
+  loadedAt = Date.now();
   mergeLocal();
+}
+
+// Parfium'un ürün listesi tarayıcıdan okunabiliyor: günlük görevi beklemeden doğrudan mağazadan kontrol et.
+// Başarısız olursa sessizce sunucu verisiyle devam edilir.
+let loadedAt = 0, liveParfium = [], liveAt = null;
+async function loadLiveParfium() {
+  try {
+    const r = await fetch('https://parfium.bg/products.json?limit=50', { credentials: 'omit', cache: 'no-store', signal: AbortSignal.timeout(15000) });
+    if (!r.ok) return false;
+    const { products: list } = await r.json();
+    liveParfium = list.filter((p) => /парфюм|parfum|perfume/i.test(p.product_type || '')).map((p) => {
+      const nums = (k) => p.variants.map((v) => parseFloat(v[k])).filter((x) => x > 0);
+      const prices = nums('price'), compare = nums('compare_at_price');
+      const at = new Date(p.published_at || p.created_at).toISOString();
+      const bare = p.title.toLowerCase().startsWith((p.vendor || '').toLowerCase()) ? p.title.slice((p.vendor || '').length) : p.title;
+      return {
+        id: `parfium:${p.id}`, shop: 'parfium', brand: p.vendor, name: p.title, url: `https://parfium.bg/products/${p.handle}`,
+        image: p.images?.[0]?.src || null, price: prices.length ? Math.min(...prices) : null,
+        oldPrice: compare.length ? Math.max(...compare) : null, currency: 'EUR',
+        sizes: p.variants.map((v) => v.title).filter((t) => t && t !== 'Default Title'),
+        available: p.variants.some((v) => v.available), type: p.product_type,
+        gender: guessGenderLocal(`${(p.tags || []).filter((t) => t.startsWith('Пол:')).join(' ')} ${p.product_type} ${p.title}`),
+        publishedAt: at, firstSeen: at,
+        fragranticaSearch: fragSearch(`${p.vendor} ${bare}`.replace(/\b(eau de (parfum|toilette|cologne)|edp|edt|extrait de parfum)\b|\d+\s?ml|[\u0400-\u04FF]+/gi, ' ').replace(/\s+/g, ' ').trim()),
+      };
+    });
+    liveAt = new Date().toISOString();
+    mergeLocal();
+    return true;
+  } catch { return false; }
+}
+
+// Kullanıcı bir şey okurken/yazarken ekranı altından çekme: yalnız Yeniler/Kodlar açıkken yeniden çiz.
+function renderIfIdle() {
+  updateBadges();
+  if ((tab === 'new' || tab === 'codes') && $('#sheet').classList.contains('hidden')) render();
+}
+let refreshing = false;
+async function refreshData(manual) {
+  if (refreshing) return;
+  refreshing = true;
+  if (manual) toast('Kontrol ediliyor…');
+  const before = new Set(products.map((p) => p.id));
+  const old = [serverProducts, serverCodes, meta];
+  await loadData();
+  if (!meta) { [serverProducts, serverCodes, meta] = old; mergeLocal(); } // çevrimdışı: eldekini koru
+  const live = await loadLiveParfium();
+  refreshing = false;
+  renderIfIdle();
+  if (manual) {
+    const n = products.filter((p) => !before.has(p.id)).length;
+    toast(n ? `${n} yeni parfüm geldi` : live ? 'Kontrol edildi, yeni ürün yok' : 'Parfium’a şu an ulaşılamadı; son kayıtlı liste gösteriliyor');
+  }
 }
 
 // Notino otomatik erişime kapalı: ürünleri ve kodları kullanıcı yer imiyle yakalar, burada (cihazda) saklanır
@@ -97,7 +151,13 @@ function mergeLocal() {
     ...it, id: 'notino:' + it.id, shop: 'notino', currency: 'EUR', gender: guessGenderLocal(`${it.name} ${it.brand}`),
     fragranticaSearch: fragSearch(`${it.brand || ''} ${(it.name || '').replace(/[\u0400-\u04FF]+/g, ' ')}`.replace(/\s+/g, ' ').trim()),
   }));
-  products = [...serverProducts.filter((p) => p.shop !== 'notino'), ...nItems]
+  const live = new Map(liveParfium.map((p) => [p.id, p]));
+  const base = serverProducts.filter((p) => p.shop !== 'notino').map((p) => {
+    const l = live.get(p.id);
+    live.delete(p.id);
+    return l ? { ...p, price: l.price, oldPrice: l.oldPrice, available: l.available } : p; // güncel fiyat
+  });
+  products = [...base, ...live.values(), ...nItems]
     .sort((a, b) => (b.publishedAt || b.firstSeen || '').localeCompare(a.publishedAt || a.firstSeen || ''));
   const nCodes = Object.values(N.codes || {}).map((c) => ({ ...c, id: 'notino:' + c.code, shop: 'notino', active: c.lastSeen === N.lastCapture }));
   codes = [...serverCodes, ...nCodes].sort((a, b) => Number(!!b.active) - Number(!!a.active) || (b.firstSeen || '').localeCompare(a.firstSeen || ''));
@@ -153,6 +213,15 @@ function matchesQuery(...fields) {
   return fields.some((f) => norm(f).includes(q));
 }
 
+// "bugün 12:46" / "dün 21:42" / "22 Ara 09:33"
+function fmtWhen(iso) {
+  if (!iso) return '—';
+  const d = new Date(iso), t = d.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+  const day = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+  const diff = Math.round((day(new Date()) - day(d)) / 864e5);
+  return `${diff === 0 ? 'bugün' : diff === 1 ? 'dün' : fmtDate(iso)} ${t}`;
+}
+
 function viewNew() {
   const st = meta?.status || {};
   const status = Object.entries(SHOPS).map(([k, label]) => {
@@ -162,8 +231,9 @@ function viewNew() {
       return `<a class="stat" href="${esc(s?.home || 'https://www.notino.bg/novinki/')}" target="_blank" rel="noopener" title="Notino’yu aç, yer imine dokun"><i class="dot"></i>${label}: ${n} · elle, ${fmtDate(S.notino.lastCapture)} · yenile ↗</a>`;
     }
     if (!s) return `<span class="stat bad"><i class="dot"></i>${label}: veri yok</span>`;
+    const at = k === 'parfium' && liveAt ? liveAt : s.at;
     return s.ok
-      ? `<span class="stat"><i class="dot"></i>${label}: ${s.count}</span>`
+      ? `<span class="stat"><i class="dot"></i>${label}: ${fmtWhen(at)}</span>`
       : `<a class="stat bad" href="${esc(s.home)}" target="_blank" rel="noopener" title="${esc(s.error)}"><i class="dot"></i>${label}: ${s.blocked ? 'otomatik erişim engelli · siteyi aç ↗' : 'hata'}</a>`;
   }).join('');
 
@@ -184,7 +254,7 @@ function viewNew() {
 
   return `
     <h2 class="section">Yeni eklenen parfümler</h2>
-    <div class="sub">${meta?.lastRun ? `Son kontrol: ${new Date(meta.lastRun).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' })}` : 'Henüz veri yok — günlük görev ilk kez çalıştığında dolacak.'}</div>
+    <div class="btnrow" style="align-items:center;margin:4px 0"><span class="sub">Mağazaların son kontrol saati:</span><button class="btn small" data-refresh>↻ Şimdi yenile</button></div>
     <div class="status">${status}</div>
     ${newCount ? `<div class="banner"><span>Son ziyaretinden beri <b>${newCount}</b> yeni parfüm eklendi.</span><button class="btn small" data-t="onlyNew">${filt.onlyNew ? 'Hepsini göster' : 'Göster'}</button></div>` : ''}
     <div class="chips">
@@ -1011,6 +1081,7 @@ document.addEventListener('click', async (e) => {
     save(); return render();
   }
   if (d.delcode) { S.myCodes = S.myCodes.filter((c) => c.id !== d.delcode); save(); return render(); }
+  if (d.refresh !== undefined) return refreshData(true);
   if (d.queue) return queueStart(d.queue);
   if (d.qnext !== undefined) { clearInterval(handleImport.t); return queueGo(true); }
   if (d.qstop !== undefined) { clearInterval(handleImport.t); S.queue = null; save(); closeSheet(); return toast('Sıra durduruldu'); }
@@ -1068,6 +1139,11 @@ $('#q').addEventListener('input', (e) => { query = e.target.value.trim(); showCo
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
 window.addEventListener('hashchange', () => handleImport());
 
+// Uygulama arka planda açık kalıp geri dönülünce veriyi tazele (yoksa günlerce eski liste görünür)
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && loadedAt && Date.now() - loadedAt > 10 * 6e4) refreshData(false);
+});
+
 // ---------- boot ----------
 // Telefon "masaüstü sitesi" modunda açılırsa (geniş sanal ekran) her şey küçük görünür: ölçekle.
 function fitPhone() {
@@ -1084,7 +1160,7 @@ function fitPhone() {
   await loadData();
   const imported = await handleImport();
   if (!imported) render();
-  maybeNotify();
+  loadLiveParfium().then((ok) => { if (ok) renderIfIdle(); maybeNotify(); });
   S.lastVisit = new Date().toISOString();
   if (tab === 'codes') S.lastCodesVisit = S.lastVisit;
   save();

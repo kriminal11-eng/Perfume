@@ -13,7 +13,7 @@ Bir parfümsever için kişisel takip uygulaması (telefona kurulabilen web uygu
 | Parça | Ne yapar |
 |---|---|
 | `scraper/` | Node betiği. `parfium.bg` (Shopify `products.json`), `parfimo.bg` ("Нов продукт" listesi, Playwright ile) ve kod taraması. |
-| `.github/workflows/daily.yml` | Her gün 06:23 UTC'de çalışır, `docs/data/*.json`'u günceller, yeni ürün/kod varsa **GitHub issue açar** (GitHub mobil uygulaması telefona bildirim yollar) ve isteğe bağlı **Telegram** mesajı gönderir. |
+| `.github/workflows/daily.yml` | Günde birkaç kez çalışır (GitHub saatlerce geciktirebildiği için), `docs/data/*.json`'u günceller, yeni ürün/kod varsa **GitHub issue açar** (GitHub mobil uygulaması telefona bildirim yollar) ve isteğe bağlı **Telegram** mesajı gönderir. |
 | `docs/` | Uygulamanın kendisi (derleme gerektirmez). GitHub Pages ile yayınlanır. |
 | `docs/capture.js` | Fragrantica yer imi (bookmarklet). Fragrantica'da açtığın parfüm sayfasındaki bilgileri uygulamaya aktarır. |
 

@@ -2,8 +2,13 @@ name: Günlük parfüm takibi
 
 on:
   schedule:
-    - cron: '23 6 * * *'    # her gün 06:23 UTC (Sofya 08:23 / İstanbul 09:23)
-    - cron: '47 13 * * *'   # yedek: 13:47 UTC — GitHub sabahki çalıştırmayı atlarsa öğleden sonra telafi eder
+    # GitHub zamanlanmış görevleri 1-8 saat geç başlatabiliyor. Bu yüzden güne yayılmış birden çok saat var:
+    # gece olanlar geciktiğinde bile sabaha yetişir. Son taramadan 2 saat geçmediyse run.mjs taramayı atlar.
+    - cron: '37 21 * * *'
+    - cron: '11 0 * * *'
+    - cron: '41 2 * * *'
+    - cron: '23 6 * * *'
+    - cron: '47 13 * * *'
   workflow_dispatch: {}
 
 permissions:
