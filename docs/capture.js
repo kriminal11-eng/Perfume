@@ -114,7 +114,8 @@
       seenC[c] = 1;
       var ctx = text.slice(Math.max(0, m.index - 90), m.index + m[0].length + 90);
       var pct = ctx.match(/-?\s?(\d{1,2})\s?%/);
-      codes.push({ code: c, discount: pct ? '-' + pct[1] + '%' : null, app: /приложение|мобилн|\bapp\b/i.test(ctx), text: ctx });
+      var until = ctx.match(/до\s+(\d{1,2}[./]\d{1,2}(?:[./]\d{2,4})?)/);
+      codes.push({ code: c, discount: pct ? '-' + pct[1] + '%' : null, validUntil: until ? until[1] : null, app: /приложение|мобилн|\bapp\b/i.test(ctx), text: ctx });
     }
 
     var firstCard = (function () { var a = $$('a[href]').filter(function (x) { return isProductHref(x.getAttribute('href')) && $('img', x); })[0]; if (!a) return null; var c = a, g = 0; while (c.parentElement && g++ < 4) c = c.parentElement; return c.outerHTML.replace(/\s+/g, ' ').replace(/<svg[\s\S]*?<\/svg>/g, '<svg/>').slice(0, 3000); })();
