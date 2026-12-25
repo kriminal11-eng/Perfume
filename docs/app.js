@@ -3,7 +3,7 @@
 // Kişisel veriler (koleksiyon, wishlist, Fragrantica kayıtları): bu cihazın localStorage'ı.
 
 const KEY = 'pd.v1';
-const APP_VERSION = 19;
+const APP_VERSION = 20;
 const SHOPS = { parfium: 'Parfium', parfimo: 'Parfimo', notino: 'Notino' };
 const SEASONS = [
   ['winter', 'Kış'], ['spring', 'İlkbahar'], ['summer', 'Yaz'], ['fall', 'Sonbahar'],
@@ -163,6 +163,26 @@ function mergeLocal() {
   codes = [...serverCodes, ...nCodes].sort((a, b) => Number(!!b.active) - Number(!!a.active) || (b.firstSeen || '').localeCompare(a.firstSeen || ''));
 }
 
+// Kodun son günü: "31.12", "31.12.2026", "31/12/26". Yıl yazmıyorsa kodun ilk görüldüğü tarihe göre bulunur.
+function codeEnd(c) {
+  const m = String(c.validUntil || '').match(/^(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?/);
+  if (!m || +m[2] < 1 || +m[2] > 12 || +m[1] < 1 || +m[1] > 31) return null;
+  const seen = new Date(c.firstSeen || Date.now());
+  const y = m[3] ? (+m[3] < 100 ? 2000 + +m[3] : +m[3]) : seen.getFullYear();
+  const end = new Date(y, m[2] - 1, +m[1], 23, 59, 59);
+  if (!m[3] && seen - end > 180 * 864e5) end.setFullYear(y + 1); // aralıkta görülen "10.01" gelecek yıldır
+  return end;
+}
+// Ekranda yalnız güncel kodlar: tarihi geçmemiş ve mağazada hâlâ görünen.
+// Kullanıcının kendi eklediği kodlar tarih verilmediyse süresizdir, hiç düşmez.
+function isLiveCode(c) {
+  const end = codeEnd(c);
+  if (end && end < new Date()) return false;
+  if (c.mine) return true;
+  if (c.shop === 'notino' && Date.now() - Date.parse(c.lastSeen) > 14 * 864e5) return false; // uzun süredir doğrulanmadı
+  return !!c.active;
+}
+
 const isNewSince = (p, ts) =>
   (!p.baseline && p.firstSeen > ts) || (p.shop === 'parfium' && p.publishedAt && p.publishedAt > ts);
 const isFresh = (p) => isNewSince(p, new Date(Date.now() - 3 * 864e5).toISOString());
@@ -192,7 +212,7 @@ function render() {
 
 function updateBadges() {
   const n = products.filter((p) => isNewSince(p, prevVisit)).length;
-  const c = codes.filter((x) => x.active && x.firstSeen > prevCodesVisit).length;
+  const c = codes.filter((x) => isLiveCode(x) && x.firstSeen > prevCodesVisit).length;
   const bn = $('#b-new'), bc = $('#b-codes');
   bn.textContent = n > 99 ? '99+' : n; bn.classList.toggle('on', n > 0 && tab !== 'new');
   bc.textContent = c; bc.classList.toggle('on', c > 0 && tab !== 'codes');
@@ -327,11 +347,11 @@ function itemRow(i) {
 }
 
 function viewCodes() {
-  const all = [...S.myCodes.map((c) => ({ ...c, mine: true, active: true })), ...codes];
+  const all = [...S.myCodes.map((c) => ({ ...c, mine: true, active: true })), ...codes].filter(isLiveCode);
   const list = all.filter((c) => matchesQuery(c.code, c.text, c.shop));
   return `
     <div class="toolbar">
-      <div><h2 class="section">İndirim kodları</h2><div class="sub">Mağaza sayfaları ve duyuru alanları her gün taranır. Uygulamaya özel kodlar "Uygulama" etiketiyle işaretlenir.</div></div>
+      <div><h2 class="section">İndirim kodları</h2><div class="sub">Yalnız güncel kodlar görünür; tarihi geçen ya da mağazadan kalkan kod kendiliğinden düşer. Uygulamaya özel kodlar "Uygulama" etiketiyle işaretlenir.</div></div>
       <button class="btn" data-addcode><svg><use href="#i-plus"/></svg>Kod ekle</button>
     </div>
     ${list.length ? `<div class="list">${list.map(codeCard).join('')}</div>` : `<div class="empty"><svg><use href="#i-tag"/></svg><p>Şu an bulunmuş bir kod yok. Bulunduğunda burada ve bildirimlerde göreceksin.</p></div>`}
@@ -340,12 +360,12 @@ function viewCodes() {
 
 function codeCard(c) {
   const isNew = c.active && !c.mine && c.firstSeen > prevCodesVisit;
-  return `<div class="code-card ${c.active ? '' : 'inactive'}">
+  return `<div class="code-card">
     <div class="code-top">
       <button class="code" data-copy="${esc(c.code)}" title="Kopyala">${esc(c.code)}</button>
       <div style="text-align:right">
         <div><b>${esc(SHOPS[c.shop] || c.shop || '')}</b> ${c.discount ? `<span class="disc">${esc(c.discount)}</span>` : ''}</div>
-        <div class="sub">${isNew ? '<span class="flag" style="position:static">YENİ</span> ' : ''}${c.app ? '<span class="pill decant">Uygulama</span>' : ''}${c.mine ? '<span class="pill">Benim notum</span>' : ''}${c.active ? '' : '<span class="pill">Artık görünmüyor</span>'}</div>
+        <div class="sub">${isNew ? '<span class="flag" style="position:static">YENİ</span> ' : ''}${c.app ? '<span class="pill decant">Uygulama</span>' : ''}${c.mine ? '<span class="pill">Benim notum</span>' : ''}${c.mine && !c.validUntil ? '<span class="pill">Süresiz</span>' : ''}</div>
       </div>
     </div>
     <div class="btnrow">
@@ -999,7 +1019,7 @@ async function importData(file) {
 async function maybeNotify() {
   if (!S.notify || !('Notification' in window) || Notification.permission !== 'granted') return;
   const n = products.filter((p) => isNewSince(p, prevVisit)).length;
-  const c = codes.filter((x) => x.active && x.firstSeen > prevCodesVisit);
+  const c = codes.filter((x) => isLiveCode(x) && x.firstSeen > prevCodesVisit);
   if (!n && !c.length) return;
   const body = [n && `${n} yeni parfüm`, c.length && `Yeni kod: ${c.map((x) => x.code).join(', ')}`].filter(Boolean).join(' · ');
   const reg = await navigator.serviceWorker?.getRegistration();
@@ -1076,8 +1096,10 @@ document.addEventListener('click', async (e) => {
     const code = prompt('Kod:');
     if (!code) return;
     const shop = (prompt('Mağaza (parfium / parfimo / notino):', 'notino') || '').toLowerCase().trim();
-    const text = prompt('Not (indirim, son tarih…):', '') || '';
-    S.myCodes.unshift({ id: 'my:' + uid(), code: code.trim().toUpperCase(), shop, text, firstSeen: new Date().toISOString() });
+    const text = prompt('Not (indirim, alt limit…):', '') || '';
+    let validUntil = (prompt('Son tarih (ör. 31.12.2026). Süresizse boş bırak:', '') || '').trim();
+    if (validUntil && !codeEnd({ validUntil })) { toast('Tarih anlaşılmadı, kod süresiz kaydedildi'); validUntil = ''; }
+    S.myCodes.unshift({ id: 'my:' + uid(), code: code.trim().toUpperCase(), shop, text, validUntil: validUntil || null, firstSeen: new Date().toISOString() });
     save(); return render();
   }
   if (d.delcode) { S.myCodes = S.myCodes.filter((c) => c.id !== d.delcode); save(); return render(); }

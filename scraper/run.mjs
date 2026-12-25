@@ -45,6 +45,7 @@ async function main() {
   const status = {};
   const newItems = [];
   const foundCodes = [];
+  const codesScanned = new Set(); // kod sayfaları gerçekten okunabilen mağazalar
 
   for (const [key, shop] of Object.entries(SHOPS)) {
     const hadBaseline = Object.keys(seen).some((id) => id.startsWith(key + ':'));
@@ -70,7 +71,10 @@ async function main() {
       console.warn(`[${key}] FAILED: ${e.message}`);
     }
     try {
-      for (const pg of await shop.mod.pages()) foundCodes.push(...findCodes(pg.html, { shop: key, url: pg.url }));
+      for (const pg of await shop.mod.pages()) {
+        if (pg.status === 200 && pg.html) codesScanned.add(key);
+        foundCodes.push(...findCodes(pg.html, { shop: key, url: pg.url }));
+      }
     } catch (e) {
       console.warn(`[${key}] code scan failed: ${e.message}`);
     }
@@ -86,7 +90,8 @@ async function main() {
     .sort((a, b) => (b.publishedAt || b.firstSeen).localeCompare(a.publishedAt || a.firstSeen));
 
   // Codes: merge with history, mark active if seen this run.
-  const codeMap = new Map(prevCodes.map((c) => [c.id, { ...c, active: false }]));
+  // Mağaza sayfası bu sefer okunamadıysa kodun durumunu değiştirme: geçici hata geçerli kodu ekrandan düşürmesin.
+  const codeMap = new Map(prevCodes.map((c) => [c.id, { ...c, active: codesScanned.has(c.shop) ? false : c.active }]));
   const newCodes = [];
   for (const c of foundCodes) {
     const prev = codeMap.get(c.id);
